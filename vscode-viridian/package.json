@@ -2,7 +2,7 @@
   "name": "vscode-viridian",
   "displayName": "Viridian Origins Datapacks",
   "description": "Validation, autocomplete, hover docs and navigation for Origins/Apoli datapacks on Viridian Origins",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "publisher": "caramel",
   "license": "MIT",
   "private": true,
@@ -56,6 +56,11 @@
         "title": "Open Origin Preview to the Side",
         "category": "Viridian",
         "icon": "$(open-preview)"
+      },
+      {
+        "command": "viridian.checkForUpdates",
+        "title": "Check for Updates",
+        "category": "Viridian"
       }
     ],
     "menus": {
@@ -101,6 +106,12 @@
           ],
           "default": "warning",
           "description": "How to report power, origin and layer ids that aren't defined in the workspace or built into the mod."
+        },
+        "viridian.updates.checkAutomatically": {
+          "type": "boolean",
+          "default": true,
+          "scope": "application",
+          "description": "Check GitHub daily for new extension releases and notify once per version. Updates are installed manually from VSIX."
         }
       }
     }

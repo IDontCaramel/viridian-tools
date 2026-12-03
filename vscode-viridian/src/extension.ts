@@ -9,6 +9,7 @@ import { scaffolds } from "./features/scaffolds.ts";
 import { registerCommands } from "./features/commands.ts";
 import { ZIP_SCHEME, ZipFileSystem } from "./features/zip.ts";
 
+import { registerUpdateChecker } from "./features/updates.ts";
 import { registerOriginPreview } from "./features/preview.ts";
 
 const FILES = "**/data/*/{powers,origins,origin_layers,badges,global_powers}/**/*.{json,jsonc,json5}";
@@ -17,6 +18,7 @@ export function activate(context: vscode.ExtensionContext): void {
   const index = new DatapackIndex(loadCatalog());
   const diagnostics = vscode.languages.createDiagnosticCollection("viridian");
   const output = vscode.window.createOutputChannel("Viridian");
+  registerUpdateChecker(context, output);
   const zip = new ZipFileSystem();
   context.subscriptions.push(diagnostics, output, zip,
     vscode.workspace.registerFileSystemProvider(ZIP_SCHEME, zip, { isCaseSensitive: true, isReadonly: true }));
