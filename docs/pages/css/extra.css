@@ -1,0 +1,6 @@
+/* small tweaks on top of the readthedocs theme */
+.wy-side-nav-search, .wy-nav-top { background-color: #2e7d4f; }
+.wy-side-nav-search > a { color: #fff; }
+.rst-content table { display: block; overflow-x: auto; }
+.rst-content table td, .rst-content table th { white-space: normal; vertical-align: top; }
+.viridian-badge { display: inline-block; padding: 1px 8px; border-radius: 3px; background: #2e7d4f; color: #fff; font-size: 85%; }

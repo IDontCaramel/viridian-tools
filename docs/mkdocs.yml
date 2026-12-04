@@ -1,0 +1,54 @@
+site_name: Viridian Origins
+site_description: Docs for the powers, actions and options Viridian Origins adds on top of Origins
+site_url: https://idontcaramel.github.io/viridian-tools/
+repo_url: https://github.com/IDontCaramel/viridian-tools
+edit_uri: edit/main/docs/pages/
+docs_dir: pages
+site_dir: site
+strict: true
+
+theme:
+  name: readthedocs
+  navigation_depth: 3
+  collapse_navigation: false
+  sticky_navigation: true
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - css/extra.css
+
+nav:
+  - Home: index.md
+  - Types:
+      - Power types:
+          - Overview: types/power_types/index.md
+          - Effect aura: types/power_types/effect_aura.md
+          - False glint: types/power_types/false_glint.md
+          - Hallucinate: types/power_types/hallucinate.md
+          - Hide model part: types/power_types/hide_model_part.md
+          - Neutral mob: types/power_types/neutral_mob.md
+          - Passive mob: types/power_types/passive_mob.md
+          - Phantom sound: types/power_types/phantom_sound.md
+          - Scare mob: types/power_types/scare_mob.md
+          - Shadow figure: types/power_types/shadow_figure.md
+          - Shuffle skins: types/power_types/shuffle_skins.md
+          - Skin: types/power_types/skin.md
+          - Transform: types/power_types/transform.md
+      - Entity action types:
+          - Anger nearby: types/entity_action_types/anger_nearby.md
+      - Bi-entity action types:
+          - Anger nearby: types/bientity_action_types/anger_nearby.md
+  - Changes from Origins:
+      - Adjusted powers: changes/adjusted_powers.md
+      - Other behavior changes: changes/behavior.md
+  - Misc:
+      - Commands: misc/commands.md
+      - Configuration: misc/configuration.md
+      - Permissions: misc/permissions.md
+      - Pehkui compatibility: misc/pehkui.md

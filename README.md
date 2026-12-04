@@ -44,3 +44,17 @@ In VS Code settings, search for `Viridian`:
 | `viridian.validation.enable` | `true` | Turns diagnostics on or off. |
 | `viridian.validation.unknownFields` | `warning` | Sets how fields ignored by the mod are reported. Options are `warning`, `information`, and `off`. |
 | `viridian.validation.missingReferences` | `warning` | Sets how unresolved power, origin, layer, and badge references are reported. Options are `warning`, `information`, and `off`. |
+
+## Docs site
+
+`docs/` holds the Viridian docs site, published to GitHub Pages at https://idontcaramel.github.io/viridian-tools/. It only covers what Viridian adds or changes and links to the [Origins docs](https://origins.readthedocs.io/en/latest/) for everything else.
+
+Pages are Markdown files in `docs/pages/`, built with MkDocs and the Read the Docs theme. To preview locally:
+
+```sh
+cd docs
+pip install -r requirements.txt
+mkdocs serve
+```
+
+Pushing changes under `docs/` to `main` rebuilds and deploys the site. In the repository settings, set **Pages > Source** to **GitHub Actions**.
