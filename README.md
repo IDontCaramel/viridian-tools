@@ -56,5 +56,3 @@ cd docs
 pip install -r requirements.txt
 mkdocs serve
 ```
-
-Pushing changes under `docs/` to `main` rebuilds and deploys the site. In the repository settings, set **Pages > Source** to **GitHub Actions**.
