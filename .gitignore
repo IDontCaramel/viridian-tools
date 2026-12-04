@@ -1,5 +1,6 @@
 # dependencies
 node_modules/
+docs/.venv/
 
 # build output and caches
 dist/
@@ -27,3 +28,6 @@ coverage/
 .it-*/
 
 /viridian-workshop/
+
+# docs build output
+docs/site/
