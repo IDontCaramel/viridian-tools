@@ -11,13 +11,14 @@ These docs cover **only what Viridian adds or changes**. For everything else, li
 * **[Power types](types/power_types/index.md)**: new power types under the `viridian:` namespace, such as mob behavior, player model changes, transformation and paranoia effects.
 * **[Action types](types/entity_action_types/anger_nearby.md)**: new entity and bi-entity actions.
 * **[Adjusted powers](changes/adjusted_powers.md)**: built-in origin powers that behave differently from Origins 1.20, and why.
+* **[Phasing](changes/phasing.md)**: new optional fields for the phasing power, and the third person camera while phasing.
 * **[Other behavior changes](changes/behavior.md)**: other differences from Origins that a server may notice.
 * **[Commands](misc/commands.md)**, **[Configuration](misc/configuration.md)** and **[Permissions](misc/permissions.md)**: new commands, config options and LuckPerms nodes.
 * **[Pehkui compatibility](misc/pehkui.md)**: Viridian has a built-in port of Pehkui, so packs that use `pehkui:` scale types keep working.
 
 ## The `viridian:` namespace
 
-Everything Viridian adds uses the `viridian:` namespace, for example `viridian:passive_mob`. The original `origins:` and `apoli:` types are never given new fields.
+Everything Viridian adds uses the `viridian:` namespace, for example `viridian:passive_mob`. The original `origins:` and `apoli:` types only get new fields in rare cases, like [phasing](changes/phasing.md). Those fields are optional, and leaving them out keeps the original behavior.
 
 !!! warning
     A datapack that uses a `viridian:` type only works on Viridian Origins. The original Origins mod will report the type as unknown and skip the power.

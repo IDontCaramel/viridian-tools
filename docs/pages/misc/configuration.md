@@ -11,6 +11,8 @@ For the original options, see the [Origins docs](https://origins.readthedocs.io/
   "performVersionCheck": true,
   "defaultOriginChanges": 0,
   "disablePhantomBlindness": false,
+  "phantomPhasingShape": "",
+  "phantomPhasingAlpha": 0.0,
   "origins": { ... }
 }
 ```
@@ -28,6 +30,20 @@ Admins can change this in game with `/origin changes <amount>`.
 Default: `false`
 
 Set to `true` to remove the blindness fog Phantoms see while phasing through blocks. See [Adjusted powers](../changes/adjusted_powers.md#phasing-blindness-phantom). Restart the server after changing it. Players don't need to change their own config.
+
+### `phantomPhasingShape`
+
+Default: `""` (off)
+
+Set to a [shape](https://origins.readthedocs.io/en/latest/types/data_types/shape/) (`"sphere"`, `"cube"` or `"star"`, or their other names `"euclidean"`, `"chebyshev"` and `"manhattan"`, in any case) to change how Phantoms see while phasing through blocks. Instead of the blindness fog, the blocks they can phase through within 10 blocks disappear, using the [`shape`](../changes/phasing.md#new-fields) field of the phasing power. Other values are ignored with a warning in the log.
+
+This wins over `disablePhantomBlindness`. Restart the server after changing it. Players don't need to change their own config.
+
+### `phantomPhasingAlpha`
+
+Default: `0`
+
+Only with `phantomPhasingShape`. How visible the hidden blocks stay, from `0` (gone) to `1`. Above `0` they're drawn see-through, so Phantoms can still tell what's around them. `0.3` works well.
 
 ### `performVersionCheck`
 

@@ -46,6 +46,7 @@ nav:
           - Anger nearby: types/bientity_action_types/anger_nearby.md
   - Changes from Origins:
       - Adjusted powers: changes/adjusted_powers.md
+      - Phasing: changes/phasing.md
       - Other behavior changes: changes/behavior.md
   - Misc:
       - Commands: misc/commands.md
