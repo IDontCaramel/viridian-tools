@@ -12,7 +12,7 @@ In Viridian the F5 camera passes through every block the player can phase throug
 
 ## New fields
 
-<span class="viridian-badge">Viridian only</span> These fields only do something on Viridian. The original Origins mod ignores them, so the power falls back to the original `remove_blocks` behavior there.
+These fields only do something on Viridian. The original Origins mod ignores them, so the power falls back to the original `remove_blocks` behavior there.
 
 Field | Type | Default | Description
 ------|------|---------|-------------

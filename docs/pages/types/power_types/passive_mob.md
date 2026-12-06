@@ -1,6 +1,6 @@
 # Passive Mob
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Matching mobs never attack the holder. They won't target the holder, won't keep them as a target, and stay calm even when the holder hits them.
 

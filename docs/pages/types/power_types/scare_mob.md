@@ -1,6 +1,6 @@
 # Scare Mob
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Matching mobs run away from the holder, the same way creepers run from Felines in Origins. Mobs notice the holder within 6 blocks and flee at 1 to 1.2 times their normal speed.
 

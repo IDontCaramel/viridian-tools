@@ -1,6 +1,6 @@
 # Transform
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Makes the holder look like another entity, such as a pig or a zombie. Every player sees the same thing.
 

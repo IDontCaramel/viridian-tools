@@ -1,6 +1,6 @@
 # Hallucinate
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Every now and then a fake mob or player appears beside or behind the holder, never straight ahead. It stands still and stares at the holder, then vanishes.
 

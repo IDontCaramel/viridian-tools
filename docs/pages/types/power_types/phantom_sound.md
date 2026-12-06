@@ -1,6 +1,6 @@
 # Phantom Sound
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Plays sounds at random spots around the holder, like a creeper hissing or a door opening, with nothing there to make them.
 

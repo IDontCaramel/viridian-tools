@@ -1,6 +1,6 @@
 # Neutral Mob
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Matching mobs leave the holder alone until the holder attacks them. A mob that was attacked by the holder (also with a projectile) may fight back. Other mobs of the same kind stay neutral.
 

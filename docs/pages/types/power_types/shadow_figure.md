@@ -1,6 +1,6 @@
 # Shadow Figure
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Random living entities are drawn as flat black silhouettes, without armor, held items, name tags or other details.
 

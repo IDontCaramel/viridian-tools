@@ -1,6 +1,6 @@
 # Anger Nearby
 
-[Bi-entity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_action_types/) <span class="viridian-badge">Viridian only</span>
+[Bi-entity Action Type](https://origins.readthedocs.io/en/latest/types/bientity_action_types/)
 
 Makes mobs around the actor angry at the target. Use it in powers like [`apoli:target_action_on_hit`](https://origins.readthedocs.io/en/latest/types/power_types/target_action_on_hit/) so the holder's allies turn on whoever they hit.
 

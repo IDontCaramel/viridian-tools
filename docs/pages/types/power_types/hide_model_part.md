@@ -1,6 +1,6 @@
 # Hide Model Part
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Hides parts of the holder's player model. Every player sees the hidden parts. With the default fields, the whole player and their equipment become invisible.
 

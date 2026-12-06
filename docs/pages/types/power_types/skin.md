@@ -1,6 +1,6 @@
 # Skin
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Changes the holder's skin, player model or cape. The skin can come from a PNG in the datapack or be copied from another player.
 

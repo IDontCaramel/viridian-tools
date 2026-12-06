@@ -1,6 +1,6 @@
 # Effect Aura
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Gives status effects to other players inside a sphere around the holder, for as long as they stay inside. The effect can get stronger the closer a player is to the holder.
 

@@ -1,6 +1,6 @@
 # Shuffle Skins
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Other players appear with the skin of a random player the holder has seen on this server. Their names stay the same.
 

@@ -1,6 +1,6 @@
 # False Glint
 
-[Power Type](index.md) <span class="viridian-badge">Viridian only</span>
+[Power Type](index.md)
 
 Random items look enchanted to the holder. This shows everywhere items are drawn: in inventories, in hands, on the ground, in item frames and on worn armor.
 

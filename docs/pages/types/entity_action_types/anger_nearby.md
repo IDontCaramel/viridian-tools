@@ -1,6 +1,6 @@
 # Anger Nearby
 
-[Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/) <span class="viridian-badge">Viridian only</span>
+[Entity Action Type](https://origins.readthedocs.io/en/latest/types/entity_action_types/)
 
 Makes mobs around the entity angry at that entity.
 
