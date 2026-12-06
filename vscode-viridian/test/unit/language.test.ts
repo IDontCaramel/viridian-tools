@@ -20,6 +20,20 @@ const originPath = "/pack/data/demo/origins/test.json";
 const inspect = (value: unknown, path = powerPath) => analyzeText(JSON.stringify(value), path, catalog)!;
 const codes = (value: unknown, path = powerPath) => inspect(value, path).problems.map(p => p.code);
 
+test("new Viridian powers validate their fields and skin model values", () => {
+  for (const power of [
+    { type: "viridian:effect_aura", radius: 8, effect: { effect: "minecraft:speed" } },
+    { type: "viridian:transform", entity_type: "minecraft:zombie" },
+    { type: "viridian:hide_model_part", parts: ["head", "cape"] },
+    { type: "viridian:skin", model: "slim" },
+    ...["false_glint", "hallucinate", "neutral_mob", "passive_mob", "phantom_sound",
+      "scare_mob", "shadow_figure", "shuffle_skins"].map(id => ({ type: `viridian:${id}` })),
+  ]) assert.deepEqual(codes(power), ["mod-only"], power.type);
+  assert.ok(codes({ type: "viridian:skin", model: "invalid" }).includes("invalid-value"));
+  assert.ok(codes({ type: "viridian:transform" }).includes("missing-field"));
+  assert.ok(codes({ type: "viridian:effect_aura", radius: {} }).includes("wrong-type"));
+});
+
 test("diagnostic codes distinguish rejected values, unsupported types and coercions", () => {
   assert.deepEqual(codes({ type: "origins:simple" }), []);
   assert.deepEqual(codes({ type: "origins:dummy", ignored: 5 }), ["unknown-field"]);

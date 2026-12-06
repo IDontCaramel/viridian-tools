@@ -31,3 +31,17 @@ coverage/
 
 # docs build output
 docs/site/
+
+# agent instructions and local notes
+[Aa][Gg][Ee][Nn][Tt]*.[Mm][Dd]
+[Cc][Ll][Aa][Uu][Dd][Ee]*.[Mm][Dd]
+[Gg][Ee][Mm][Ii][Nn][Ii]*.[Mm][Dd]
+[Ss][Kk][Ii][Ll][Ll]*.[Mm][Dd]
+[Hh][Aa][Nn][Dd][Oo][Ff][Ff]*.[Mm][Dd]
+.github/copilot-instructions.md
+.github/instructions/*.md
+.agents/
+.claude/
+.codex/
+.cursor/
+.gemini/

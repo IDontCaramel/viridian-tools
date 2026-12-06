@@ -8,7 +8,7 @@
             "required": true
           }
         },
-        "source": "power/condition/PlayerEntityConditions.java:31"
+        "source": "power/condition/PlayerEntityConditions.java:28"
       },
       "apoli:advancement": {
         "fields": {
@@ -17,7 +17,7 @@
             "required": true
           }
         },
-        "source": "power/condition/PlayerEntityConditions.java:37"
+        "source": "power/condition/PlayerEntityConditions.java:34"
       },
       "apoli:air": {
         "fields": {
@@ -30,7 +30,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BasicEntityConditions.java:128"
+        "source": "power/condition/BasicEntityConditions.java:127"
       },
       "apoli:and": {
         "fields": {
@@ -39,7 +39,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:108"
+        "source": "power/condition/ConditionCategory.java:99"
       },
       "apoli:attribute": {
         "fields": {
@@ -70,7 +70,7 @@
             "type": "biome_condition"
           }
         },
-        "source": "power/condition/WorldEntityConditions.java:164"
+        "source": "power/condition/WorldEntityConditions.java:160"
       },
       "apoli:block_collision": {
         "fields": {
@@ -90,7 +90,7 @@
             "default": 0
           }
         },
-        "source": "power/condition/WorldEntityConditions.java:123"
+        "source": "power/condition/WorldEntityConditions.java:119"
       },
       "apoli:block_in_radius": {
         "fields": {
@@ -115,7 +115,7 @@
             "default": "greater_than_or_equal"
           }
         },
-        "source": "power/condition/WorldEntityConditions.java:64"
+        "source": "power/condition/WorldEntityConditions.java:60"
       },
       "apoli:brightness": {
         "fields": {
@@ -137,7 +137,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:118"
+        "source": "power/condition/ConditionCategory.java:109"
       },
       "apoli:climbing": {
         "fields": {},
@@ -162,7 +162,7 @@
             "required": true
           }
         },
-        "source": "power/condition/DataEntityConditions.java:51"
+        "source": "power/condition/DataEntityConditions.java:48"
       },
       "apoli:constant": {
         "fields": {
@@ -171,7 +171,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:104"
+        "source": "power/condition/ConditionCategory.java:95"
       },
       "apoli:creative_flying": {
         "fields": {},
@@ -327,7 +327,7 @@
             "default": true
           }
         },
-        "source": "power/condition/MovementEntityConditions.java:38"
+        "source": "power/condition/MovementEntityConditions.java:35"
       },
       "apoli:enchantment": {
         "fields": {
@@ -383,7 +383,7 @@
             "required": true
           }
         },
-        "source": "power/condition/WorldEntityConditions.java:145"
+        "source": "power/condition/WorldEntityConditions.java:141"
       },
       "apoli:exists": {
         "fields": {},
@@ -408,7 +408,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BasicEntityConditions.java:128"
+        "source": "power/condition/BasicEntityConditions.java:127"
       },
       "apoli:fall_flying": {
         "fields": {},
@@ -442,7 +442,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BasicEntityConditions.java:128"
+        "source": "power/condition/BasicEntityConditions.java:127"
       },
       "apoli:gamemode": {
         "fields": {
@@ -451,7 +451,7 @@
             "required": true
           }
         },
-        "source": "power/condition/PlayerEntityConditions.java:47"
+        "source": "power/condition/PlayerEntityConditions.java:44"
       },
       "apoli:glowing": {
         "fields": {},
@@ -468,7 +468,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BasicEntityConditions.java:128"
+        "source": "power/condition/BasicEntityConditions.java:127"
       },
       "apoli:in_block": {
         "fields": {
@@ -477,7 +477,7 @@
             "required": true
           }
         },
-        "source": "power/condition/WorldEntityConditions.java:58"
+        "source": "power/condition/WorldEntityConditions.java:54"
       },
       "apoli:in_block_anywhere": {
         "fields": {
@@ -494,7 +494,7 @@
             "default": 1
           }
         },
-        "source": "power/condition/WorldEntityConditions.java:92"
+        "source": "power/condition/WorldEntityConditions.java:88"
       },
       "apoli:in_rain": {
         "fields": {},
@@ -571,7 +571,7 @@
             "default": true
           }
         },
-        "source": "power/condition/MovementEntityConditions.java:29"
+        "source": "power/condition/MovementEntityConditions.java:26"
       },
       "apoli:nbt": {
         "fields": {
@@ -580,7 +580,7 @@
             "required": true
           }
         },
-        "source": "power/condition/DataEntityConditions.java:82"
+        "source": "power/condition/DataEntityConditions.java:79"
       },
       "apoli:on_block": {
         "fields": {
@@ -588,7 +588,7 @@
             "type": "block_condition"
           }
         },
-        "source": "power/condition/WorldEntityConditions.java:50"
+        "source": "power/condition/WorldEntityConditions.java:46"
       },
       "apoli:on_fire": {
         "fields": {},
@@ -601,7 +601,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:113"
+        "source": "power/condition/ConditionCategory.java:104"
       },
       "apoli:passenger": {
         "fields": {
@@ -617,7 +617,7 @@
             "default": 1
           }
         },
-        "source": "power/condition/MovementEntityConditions.java:58"
+        "source": "power/condition/MovementEntityConditions.java:55"
       },
       "apoli:passenger_recursive": {
         "fields": {
@@ -633,7 +633,7 @@
             "default": 1
           }
         },
-        "source": "power/condition/MovementEntityConditions.java:58"
+        "source": "power/condition/MovementEntityConditions.java:55"
       },
       "apoli:power": {
         "fields": {
@@ -672,7 +672,7 @@
             "required": true
           }
         },
-        "source": "power/condition/DataEntityConditions.java:68"
+        "source": "power/condition/DataEntityConditions.java:65"
       },
       "apoli:raycast": {
         "fields": {
@@ -734,7 +734,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BasicEntityConditions.java:128"
+        "source": "power/condition/BasicEntityConditions.java:127"
       },
       "apoli:resource": {
         "fields": {
@@ -767,7 +767,7 @@
             "default": 1
           }
         },
-        "source": "power/condition/MovementEntityConditions.java:58"
+        "source": "power/condition/MovementEntityConditions.java:55"
       },
       "apoli:riding_recursive": {
         "fields": {
@@ -783,7 +783,7 @@
             "default": 1
           }
         },
-        "source": "power/condition/MovementEntityConditions.java:58"
+        "source": "power/condition/MovementEntityConditions.java:55"
       },
       "apoli:riding_root": {
         "fields": {
@@ -799,7 +799,7 @@
             "default": 1
           }
         },
-        "source": "power/condition/MovementEntityConditions.java:58"
+        "source": "power/condition/MovementEntityConditions.java:55"
       },
       "apoli:saturation_level": {
         "fields": {
@@ -812,7 +812,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BasicEntityConditions.java:128"
+        "source": "power/condition/BasicEntityConditions.java:127"
       },
       "apoli:scoreboard": {
         "fields": {
@@ -832,7 +832,7 @@
             "required": true
           }
         },
-        "source": "power/condition/DataEntityConditions.java:34"
+        "source": "power/condition/DataEntityConditions.java:31"
       },
       "apoli:set_size": {
         "fields": {
@@ -912,11 +912,11 @@
             "required": true
           }
         },
-        "source": "power/condition/BasicEntityConditions.java:128"
+        "source": "power/condition/BasicEntityConditions.java:127"
       },
       "apoli:using_effective_tool": {
         "fields": {},
-        "source": "power/condition/WorldEntityConditions.java:187"
+        "source": "power/condition/WorldEntityConditions.java:183"
       },
       "apoli:using_item": {
         "fields": {
@@ -924,7 +924,7 @@
             "type": "item_condition"
           }
         },
-        "source": "power/condition/WorldEntityConditions.java:153"
+        "source": "power/condition/WorldEntityConditions.java:149"
       },
       "apoli:xp_levels": {
         "fields": {
@@ -937,7 +937,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BasicEntityConditions.java:128"
+        "source": "power/condition/BasicEntityConditions.java:127"
       },
       "apoli:xp_points": {
         "fields": {
@@ -950,7 +950,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BasicEntityConditions.java:128"
+        "source": "power/condition/BasicEntityConditions.java:127"
       },
       "origins:origin": {
         "fields": {
@@ -986,7 +986,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:108"
+        "source": "power/condition/ConditionCategory.java:99"
       },
       "apoli:attacker": {
         "fields": {
@@ -1007,7 +1007,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:118"
+        "source": "power/condition/ConditionCategory.java:109"
       },
       "apoli:constant": {
         "fields": {
@@ -1016,7 +1016,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:104"
+        "source": "power/condition/ConditionCategory.java:95"
       },
       "apoli:explosive": {
         "fields": {},
@@ -1055,7 +1055,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:113"
+        "source": "power/condition/ConditionCategory.java:104"
       },
       "apoli:out_of_world": {
         "fields": {},
@@ -1103,7 +1103,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:108"
+        "source": "power/condition/ConditionCategory.java:99"
       },
       "apoli:attack_target": {
         "fields": {},
@@ -1142,7 +1142,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:118"
+        "source": "power/condition/ConditionCategory.java:109"
       },
       "apoli:constant": {
         "fields": {
@@ -1151,7 +1151,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:104"
+        "source": "power/condition/ConditionCategory.java:95"
       },
       "apoli:distance": {
         "fields": {
@@ -1204,7 +1204,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:113"
+        "source": "power/condition/ConditionCategory.java:104"
       },
       "apoli:owner": {
         "fields": {},
@@ -1278,7 +1278,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:108"
+        "source": "power/condition/ConditionCategory.java:99"
       },
       "apoli:chance": {
         "fields": {
@@ -1287,7 +1287,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:118"
+        "source": "power/condition/ConditionCategory.java:109"
       },
       "apoli:constant": {
         "fields": {
@@ -1296,7 +1296,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:104"
+        "source": "power/condition/ConditionCategory.java:95"
       },
       "apoli:empty": {
         "fields": {},
@@ -1327,7 +1327,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:113"
+        "source": "power/condition/ConditionCategory.java:104"
       },
       "apoli:still": {
         "fields": {},
@@ -1350,7 +1350,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BlockConditions.java:73"
+        "source": "power/condition/BlockConditions.java:69"
       },
       "apoli:and": {
         "fields": {
@@ -1359,11 +1359,11 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:108"
+        "source": "power/condition/ConditionCategory.java:99"
       },
       "apoli:attachable": {
         "fields": {},
-        "source": "power/condition/BlockConditions.java:92"
+        "source": "power/condition/BlockConditions.java:88"
       },
       "apoli:blast_resistance": {
         "fields": {
@@ -1376,7 +1376,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BlockConditions.java:188"
+        "source": "power/condition/BlockConditions.java:184"
       },
       "apoli:block": {
         "fields": {
@@ -1385,11 +1385,11 @@
             "required": true
           }
         },
-        "source": "power/condition/BlockConditions.java:63"
+        "source": "power/condition/BlockConditions.java:59"
       },
       "apoli:block_entity": {
         "fields": {},
-        "source": "power/condition/BlockConditions.java:166"
+        "source": "power/condition/BlockConditions.java:162"
       },
       "apoli:block_state": {
         "fields": {
@@ -1410,7 +1410,7 @@
             "type": "string"
           }
         },
-        "source": "power/condition/BlockConditions.java:136"
+        "source": "power/condition/BlockConditions.java:132"
       },
       "apoli:chance": {
         "fields": {
@@ -1419,7 +1419,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:118"
+        "source": "power/condition/ConditionCategory.java:109"
       },
       "apoli:command": {
         "fields": {
@@ -1436,7 +1436,7 @@
             "default": 1
           }
         },
-        "source": "power/condition/BlockConditions.java:218"
+        "source": "power/condition/BlockConditions.java:214"
       },
       "apoli:constant": {
         "fields": {
@@ -1445,7 +1445,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:104"
+        "source": "power/condition/ConditionCategory.java:95"
       },
       "apoli:distance_from_coordinates": {
         "fields": {
@@ -1575,7 +1575,7 @@
       },
       "apoli:exposed_to_sky": {
         "fields": {},
-        "source": "power/condition/BlockConditions.java:120"
+        "source": "power/condition/BlockConditions.java:116"
       },
       "apoli:fluid": {
         "fields": {
@@ -1584,7 +1584,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BlockConditions.java:103"
+        "source": "power/condition/BlockConditions.java:99"
       },
       "apoli:hardness": {
         "fields": {
@@ -1597,7 +1597,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BlockConditions.java:194"
+        "source": "power/condition/BlockConditions.java:190"
       },
       "apoli:height": {
         "fields": {
@@ -1610,7 +1610,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BlockConditions.java:53"
+        "source": "power/condition/BlockConditions.java:49"
       },
       "apoli:in_tag": {
         "fields": {
@@ -1619,11 +1619,11 @@
             "required": true
           }
         },
-        "source": "power/condition/BlockConditions.java:68"
+        "source": "power/condition/BlockConditions.java:64"
       },
       "apoli:light_blocking": {
         "fields": {},
-        "source": "power/condition/BlockConditions.java:116"
+        "source": "power/condition/BlockConditions.java:112"
       },
       "apoli:light_level": {
         "fields": {
@@ -1639,7 +1639,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BlockConditions.java:122"
+        "source": "power/condition/BlockConditions.java:118"
       },
       "apoli:material": {
         "fields": {
@@ -1650,11 +1650,11 @@
             "type": "list<string>"
           }
         },
-        "source": "power/condition/BlockConditions.java:202"
+        "source": "power/condition/BlockConditions.java:198"
       },
       "apoli:movement_blocking": {
         "fields": {},
-        "source": "power/condition/BlockConditions.java:109"
+        "source": "power/condition/BlockConditions.java:105"
       },
       "apoli:nbt": {
         "fields": {
@@ -1663,7 +1663,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BlockConditions.java:168"
+        "source": "power/condition/BlockConditions.java:164"
       },
       "apoli:offset": {
         "fields": {
@@ -1684,7 +1684,7 @@
             "default": 0
           }
         },
-        "source": "power/condition/BlockConditions.java:44"
+        "source": "power/condition/BlockConditions.java:40"
       },
       "apoli:or": {
         "fields": {
@@ -1693,11 +1693,11 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:113"
+        "source": "power/condition/ConditionCategory.java:104"
       },
       "apoli:replacable": {
         "fields": {},
-        "source": "power/condition/BlockConditions.java:90"
+        "source": "power/condition/BlockConditions.java:86"
       },
       "apoli:slipperiness": {
         "fields": {
@@ -1710,11 +1710,11 @@
             "required": true
           }
         },
-        "source": "power/condition/BlockConditions.java:182"
+        "source": "power/condition/BlockConditions.java:178"
       },
       "apoli:water_loggable": {
         "fields": {},
-        "source": "power/condition/BlockConditions.java:118"
+        "source": "power/condition/BlockConditions.java:114"
       }
     },
     "item_condition": {
@@ -1738,7 +1738,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:108"
+        "source": "power/condition/ConditionCategory.java:99"
       },
       "apoli:armor_value": {
         "fields": {
@@ -1760,7 +1760,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:118"
+        "source": "power/condition/ConditionCategory.java:109"
       },
       "apoli:constant": {
         "fields": {
@@ -1769,7 +1769,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:104"
+        "source": "power/condition/ConditionCategory.java:95"
       },
       "apoli:damageable": {
         "fields": {},
@@ -1899,7 +1899,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:113"
+        "source": "power/condition/ConditionCategory.java:104"
       },
       "apoli:power_count": {
         "fields": {
@@ -1943,7 +1943,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:108"
+        "source": "power/condition/ConditionCategory.java:99"
       },
       "apoli:category": {
         "fields": {
@@ -1952,7 +1952,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BiomeConditions.java:41"
+        "source": "power/condition/BiomeConditions.java:38"
       },
       "apoli:chance": {
         "fields": {
@@ -1961,7 +1961,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:118"
+        "source": "power/condition/ConditionCategory.java:109"
       },
       "apoli:constant": {
         "fields": {
@@ -1970,11 +1970,11 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:104"
+        "source": "power/condition/ConditionCategory.java:95"
       },
       "apoli:high_humidity": {
         "fields": {},
-        "source": "power/condition/BiomeConditions.java:31"
+        "source": "power/condition/BiomeConditions.java:28"
       },
       "apoli:in_tag": {
         "fields": {
@@ -1983,7 +1983,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BiomeConditions.java:56"
+        "source": "power/condition/BiomeConditions.java:53"
       },
       "apoli:or": {
         "fields": {
@@ -1992,7 +1992,7 @@
             "required": true
           }
         },
-        "source": "power/condition/ConditionCategory.java:113"
+        "source": "power/condition/ConditionCategory.java:104"
       },
       "apoli:precipitation": {
         "fields": {
@@ -2001,7 +2001,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BiomeConditions.java:48"
+        "source": "power/condition/BiomeConditions.java:45"
       },
       "apoli:temperature": {
         "fields": {
@@ -2014,7 +2014,7 @@
             "required": true
           }
         },
-        "source": "power/condition/BiomeConditions.java:33"
+        "source": "power/condition/BiomeConditions.java:30"
       }
     },
     "entity_action": {
@@ -2086,7 +2086,7 @@
             "default": 0
           }
         },
-        "source": "power/action/EntityActions.java:178"
+        "source": "power/action/EntityActions.java:174"
       },
       "apoli:and": {
         "fields": {
@@ -2095,7 +2095,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:42"
+        "source": "power/action/MetaActions.java:36"
       },
       "apoli:apply_effect": {
         "fields": {
@@ -2106,7 +2106,7 @@
             "type": "list<status_effect_instance>"
           }
         },
-        "source": "power/action/EntityActions.java:96"
+        "source": "power/action/EntityActions.java:93"
       },
       "apoli:area_of_effect": {
         "fields": {
@@ -2143,7 +2143,7 @@
             "required": true
           }
         },
-        "source": "power/action/EntityActions.java:142"
+        "source": "power/action/EntityActions.java:139"
       },
       "apoli:chance": {
         "fields": {
@@ -2159,7 +2159,7 @@
             "type": "entity_action"
           }
         },
-        "source": "power/action/MetaActions.java:47"
+        "source": "power/action/MetaActions.java:41"
       },
       "apoli:change_resource": {
         "fields": {
@@ -2188,7 +2188,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:60"
+        "source": "power/action/MetaActions.java:54"
       },
       "apoli:clear_effect": {
         "fields": {
@@ -2196,7 +2196,7 @@
             "type": "status_effect"
           }
         },
-        "source": "power/action/EntityActions.java:113"
+        "source": "power/action/EntityActions.java:110"
       },
       "apoli:crafting_table": {
         "fields": {},
@@ -2220,7 +2220,7 @@
             "type": "list<modifier>"
           }
         },
-        "source": "power/action/EntityActions.java:42"
+        "source": "power/action/EntityActions.java:39"
       },
       "apoli:delay": {
         "fields": {
@@ -2233,11 +2233,11 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:70"
+        "source": "power/action/MetaActions.java:63"
       },
       "apoli:dismount": {
         "fields": {},
-        "source": "power/action/EntityActions.java:196"
+        "source": "power/action/EntityActions.java:192"
       },
       "apoli:drop_inventory": {
         "fields": {
@@ -2311,7 +2311,7 @@
             "required": true
           }
         },
-        "source": "power/action/EntityActions.java:149"
+        "source": "power/action/EntityActions.java:146"
       },
       "apoli:exhaust": {
         "fields": {
@@ -2320,7 +2320,7 @@
             "required": true
           }
         },
-        "source": "power/action/EntityActions.java:87"
+        "source": "power/action/EntityActions.java:84"
       },
       "apoli:explode": {
         "fields": {
@@ -2355,7 +2355,7 @@
       },
       "apoli:extinguish": {
         "fields": {},
-        "source": "power/action/EntityActions.java:147"
+        "source": "power/action/EntityActions.java:144"
       },
       "apoli:feed": {
         "fields": {
@@ -2368,7 +2368,7 @@
             "required": true
           }
         },
-        "source": "power/action/EntityActions.java:168"
+        "source": "power/action/EntityActions.java:164"
       },
       "apoli:fire_projectile": {
         "fields": {
@@ -2405,7 +2405,7 @@
             "required": true
           }
         },
-        "source": "power/action/EntityActions.java:133"
+        "source": "power/action/EntityActions.java:130"
       },
       "apoli:give": {
         "fields": {
@@ -2460,7 +2460,7 @@
             "required": true
           }
         },
-        "source": "power/action/EntityActions.java:78"
+        "source": "power/action/EntityActions.java:75"
       },
       "apoli:if_else": {
         "fields": {
@@ -2476,7 +2476,7 @@
             "type": "entity_action"
           }
         },
-        "source": "power/action/MetaActions.java:100"
+        "source": "power/action/MetaActions.java:93"
       },
       "apoli:if_else_list": {
         "fields": {
@@ -2500,7 +2500,28 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:125"
+        "source": "power/action/MetaActions.java:118"
+      },
+      "apoli:modify_crosshair": {
+        "fields": {
+          "sprites": {
+            "type": "list<identifier>",
+            "required": true
+          },
+          "frame_length": {
+            "type": "int",
+            "required": true
+          },
+          "toggle": {
+            "type": "boolean",
+            "default": false
+          },
+          "scale": {
+            "type": "float",
+            "default": 1
+          }
+        },
+        "source": "power/action/ModifyCrosshairAction.java:25"
       },
       "apoli:modify_death_ticks": {
         "fields": {
@@ -2575,7 +2596,7 @@
       },
       "apoli:nothing": {
         "fields": {},
-        "source": "power/action/MetaActions.java:76"
+        "source": "power/action/MetaActions.java:69"
       },
       "apoli:passenger_action": {
         "fields": {
@@ -2859,7 +2880,7 @@
             "required": true
           }
         },
-        "source": "power/action/EntityActions.java:191"
+        "source": "power/action/EntityActions.java:187"
       },
       "apoli:set_on_fire": {
         "fields": {
@@ -2868,7 +2889,7 @@
             "required": true
           }
         },
-        "source": "power/action/EntityActions.java:126"
+        "source": "power/action/EntityActions.java:123"
       },
       "apoli:set_resource": {
         "fields": {
@@ -2894,7 +2915,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:79"
+        "source": "power/action/MetaActions.java:72"
       },
       "apoli:spawn_effect_cloud": {
         "fields": {
@@ -3008,6 +3029,22 @@
           }
         },
         "source": "power/action/PowerActions.java:63"
+      },
+      "viridian:anger_nearby": {
+        "fields": {
+          "radius": {
+            "type": "double",
+            "default": 16
+          },
+          "shape": {
+            "type": "shape",
+            "default": "cube"
+          },
+          "entity_condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/action/MobAngerActions.java:44"
       }
     },
     "bientity_action": {
@@ -3018,7 +3055,7 @@
             "required": true
           }
         },
-        "source": "power/action/BiEntityActions.java:77"
+        "source": "power/action/BiEntityActions.java:74"
       },
       "apoli:add_to_set": {
         "fields": {
@@ -3072,7 +3109,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:42"
+        "source": "power/action/MetaActions.java:36"
       },
       "apoli:chance": {
         "fields": {
@@ -3088,7 +3125,7 @@
             "type": "bientity_action"
           }
         },
-        "source": "power/action/MetaActions.java:47"
+        "source": "power/action/MetaActions.java:41"
       },
       "apoli:choice": {
         "fields": {
@@ -3100,7 +3137,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:60"
+        "source": "power/action/MetaActions.java:54"
       },
       "apoli:damage": {
         "fields": {
@@ -3120,7 +3157,7 @@
             "type": "list<modifier>"
           }
         },
-        "source": "power/action/BiEntityActions.java:47"
+        "source": "power/action/BiEntityActions.java:44"
       },
       "apoli:delay": {
         "fields": {
@@ -3133,7 +3170,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:70"
+        "source": "power/action/MetaActions.java:63"
       },
       "apoli:if_else": {
         "fields": {
@@ -3149,7 +3186,7 @@
             "type": "bientity_action"
           }
         },
-        "source": "power/action/MetaActions.java:100"
+        "source": "power/action/MetaActions.java:93"
       },
       "apoli:if_else_list": {
         "fields": {
@@ -3173,7 +3210,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:125"
+        "source": "power/action/MetaActions.java:118"
       },
       "apoli:invert": {
         "fields": {
@@ -3182,15 +3219,15 @@
             "required": true
           }
         },
-        "source": "power/action/BiEntityActions.java:86"
+        "source": "power/action/BiEntityActions.java:83"
       },
       "apoli:mount": {
         "fields": {},
-        "source": "power/action/BiEntityActions.java:30"
+        "source": "power/action/BiEntityActions.java:28"
       },
       "apoli:nothing": {
         "fields": {},
-        "source": "power/action/MetaActions.java:76"
+        "source": "power/action/MetaActions.java:69"
       },
       "apoli:remove_from_set": {
         "fields": {
@@ -3206,7 +3243,7 @@
       },
       "apoli:set_in_love": {
         "fields": {},
-        "source": "power/action/BiEntityActions.java:43"
+        "source": "power/action/BiEntityActions.java:40"
       },
       "apoli:side": {
         "fields": {
@@ -3219,11 +3256,11 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:79"
+        "source": "power/action/MetaActions.java:72"
       },
       "apoli:tame": {
         "fields": {},
-        "source": "power/action/BiEntityActions.java:38"
+        "source": "power/action/BiEntityActions.java:35"
       },
       "apoli:target_action": {
         "fields": {
@@ -3232,7 +3269,23 @@
             "required": true
           }
         },
-        "source": "power/action/BiEntityActions.java:77"
+        "source": "power/action/BiEntityActions.java:74"
+      },
+      "viridian:anger_nearby": {
+        "fields": {
+          "radius": {
+            "type": "double",
+            "default": 16
+          },
+          "shape": {
+            "type": "shape",
+            "default": "cube"
+          },
+          "entity_condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/action/MobAngerActions.java:36"
       }
     },
     "block_action": {
@@ -3252,7 +3305,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:42"
+        "source": "power/action/MetaActions.java:36"
       },
       "apoli:area_of_effect": {
         "fields": {
@@ -3297,7 +3350,7 @@
             "type": "block_action"
           }
         },
-        "source": "power/action/MetaActions.java:47"
+        "source": "power/action/MetaActions.java:41"
       },
       "apoli:choice": {
         "fields": {
@@ -3309,7 +3362,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:60"
+        "source": "power/action/MetaActions.java:54"
       },
       "apoli:delay": {
         "fields": {
@@ -3322,7 +3375,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:70"
+        "source": "power/action/MetaActions.java:63"
       },
       "apoli:execute_command": {
         "fields": {
@@ -3374,7 +3427,7 @@
             "type": "block_action"
           }
         },
-        "source": "power/action/MetaActions.java:100"
+        "source": "power/action/MetaActions.java:93"
       },
       "apoli:if_else_list": {
         "fields": {
@@ -3398,7 +3451,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:125"
+        "source": "power/action/MetaActions.java:118"
       },
       "apoli:modify_block_state": {
         "fields": {
@@ -3428,7 +3481,7 @@
       },
       "apoli:nothing": {
         "fields": {},
-        "source": "power/action/MetaActions.java:76"
+        "source": "power/action/MetaActions.java:69"
       },
       "apoli:offset": {
         "fields": {
@@ -3471,7 +3524,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:79"
+        "source": "power/action/MetaActions.java:72"
       },
       "apoli:spawn_entity": {
         "fields": {
@@ -3498,7 +3551,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:42"
+        "source": "power/action/MetaActions.java:36"
       },
       "apoli:chance": {
         "fields": {
@@ -3514,7 +3567,7 @@
             "type": "item_action"
           }
         },
-        "source": "power/action/MetaActions.java:47"
+        "source": "power/action/MetaActions.java:41"
       },
       "apoli:choice": {
         "fields": {
@@ -3526,7 +3579,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:60"
+        "source": "power/action/MetaActions.java:54"
       },
       "apoli:consume": {
         "fields": {
@@ -3561,7 +3614,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:70"
+        "source": "power/action/MetaActions.java:63"
       },
       "apoli:holder_action": {
         "fields": {
@@ -3588,7 +3641,7 @@
             "type": "item_action"
           }
         },
-        "source": "power/action/MetaActions.java:100"
+        "source": "power/action/MetaActions.java:93"
       },
       "apoli:if_else_list": {
         "fields": {
@@ -3612,7 +3665,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:125"
+        "source": "power/action/MetaActions.java:118"
       },
       "apoli:merge_nbt": {
         "fields": {
@@ -3634,7 +3687,7 @@
       },
       "apoli:nothing": {
         "fields": {},
-        "source": "power/action/MetaActions.java:76"
+        "source": "power/action/MetaActions.java:69"
       },
       "apoli:remove_enchantment": {
         "fields": {
@@ -3666,7 +3719,7 @@
             "required": true
           }
         },
-        "source": "power/action/MetaActions.java:79"
+        "source": "power/action/MetaActions.java:72"
       }
     },
     "power_type": {
@@ -3986,7 +4039,7 @@
             "type": "entity_condition"
           }
         },
-        "source": "power/type/BiEntityHitPowerType.java:45"
+        "source": "power/type/BiEntityHitPowerType.java:46"
       },
       "apoli:action_on_item_pickup": {
         "fields": {
@@ -4175,7 +4228,7 @@
             "type": "entity_condition"
           }
         },
-        "source": "power/type/BiEntityHitPowerType.java:45"
+        "source": "power/type/BiEntityHitPowerType.java:46"
       },
       "apoli:attacker_action_when_hit": {
         "fields": {
@@ -4390,7 +4443,7 @@
             "type": "entity_condition"
           }
         },
-        "source": "power/type/PowerTypes.java:63"
+        "source": "power/type/PowerTypes.java:60"
       },
       "apoli:edible_item": {
         "fields": {
@@ -4560,7 +4613,7 @@
             "type": "entity_condition"
           }
         },
-        "source": "power/type/PeriodicPowerType.java:26"
+        "source": "power/type/PeriodicPowerType.java:25"
       },
       "apoli:fire_immunity": {
         "fields": {
@@ -4568,7 +4621,7 @@
             "type": "entity_condition"
           }
         },
-        "source": "power/type/PowerTypes.java:79"
+        "source": "power/type/PowerTypes.java:76"
       },
       "apoli:fire_projectile": {
         "fields": {
@@ -5493,7 +5546,7 @@
             "type": "entity_condition"
           }
         },
-        "source": "power/type/PowerTypes.java:64"
+        "source": "power/type/PowerTypes.java:61"
       },
       "apoli:night_vision": {
         "fields": {
@@ -6395,6 +6448,265 @@
           }
         },
         "source": "origin/power/OriginsCallbackPowerType.java:19"
+      },
+      "viridian:effect_aura": {
+        "fields": {
+          "radius": {
+            "type": "float",
+            "required": true
+          },
+          "blocks_per_level": {
+            "type": "float",
+            "default": 0
+          },
+          "max_amplifier": {
+            "type": "int",
+            "defaultText": "MobEffectInstance.MAX_AMPLIFIER"
+          },
+          "effect": {
+            "type": "status_effect_instance"
+          },
+          "effects": {
+            "type": "list<status_effect_instance>"
+          },
+          "bientity_condition": {
+            "type": "bientity_condition"
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/EffectAuraPowerType.java:48"
+      },
+      "viridian:false_glint": {
+        "fields": {
+          "chance": {
+            "type": "float",
+            "default": 0.1
+          },
+          "interval": {
+            "type": "int",
+            "default": 1200
+          },
+          "item_condition": {
+            "type": "item_condition"
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/FalseGlintPowerType.java:20"
+      },
+      "viridian:hallucinate": {
+        "fields": {
+          "entity_types": {
+            "type": "list<entity_type>",
+            "defaultText": "List.of(EntityTypes.ZOMBIE,EntityTypes.SKELETON,EntityTypes.CREEPER,EntityTypes.SPIDER,EntityTypes.ENDERMAN,EntityTypes.PLAYER)"
+          },
+          "interval": {
+            "type": "int",
+            "default": 1200
+          },
+          "chance": {
+            "type": "float",
+            "default": 0.5
+          },
+          "min_distance": {
+            "type": "float",
+            "default": 8
+          },
+          "max_distance": {
+            "type": "float",
+            "default": 20
+          },
+          "duration": {
+            "type": "positive_int",
+            "default": 200
+          },
+          "vanish_when_seen": {
+            "type": "boolean",
+            "default": true
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/HallucinatePowerType.java:26"
+      },
+      "viridian:hide_model_part": {
+        "fields": {
+          "parts": {
+            "type": "list<part>",
+            "defaultText": "Arrays.asList(Part.values())"
+          },
+          "hide_equipment": {
+            "type": "boolean",
+            "default": true
+          },
+          "first_person": {
+            "type": "boolean",
+            "default": true
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/HideModelPartPowerType.java:50"
+      },
+      "viridian:neutral_mob": {
+        "fields": {
+          "entity_condition": {
+            "type": "entity_condition"
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/NeutralMobPowerType.java:22"
+      },
+      "viridian:passive_mob": {
+        "fields": {
+          "entity_condition": {
+            "type": "entity_condition"
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/PassiveMobPowerType.java:18"
+      },
+      "viridian:phantom_sound": {
+        "fields": {
+          "sounds": {
+            "type": "list<sound_event>",
+            "defaultText": "List.of(SoundEvents.CREEPER_PRIMED,SoundEvents.ZOMBIE_AMBIENT,SoundEvents.SKELETON_AMBIENT,SoundEvents.SPIDER_AMBIENT,SoundEvents.ENDERMAN_AMBIENT,SoundEvents.STONE_STEP,SoundEvents.WOODEN_DOOR_OPEN,SoundEvents.AMBIENT_CAVE.value())"
+          },
+          "interval": {
+            "type": "int",
+            "default": 600
+          },
+          "chance": {
+            "type": "float",
+            "default": 0.5
+          },
+          "min_distance": {
+            "type": "float",
+            "default": 4
+          },
+          "max_distance": {
+            "type": "float",
+            "default": 12
+          },
+          "volume": {
+            "type": "float",
+            "default": 1
+          },
+          "pitch": {
+            "type": "float",
+            "default": 1
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/PhantomSoundPowerType.java:26"
+      },
+      "viridian:scare_mob": {
+        "fields": {
+          "entity_condition": {
+            "type": "entity_condition"
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/ScareMobPowerType.java:45"
+      },
+      "viridian:shadow_figure": {
+        "fields": {
+          "chance": {
+            "type": "float",
+            "default": 0.25
+          },
+          "interval": {
+            "type": "int",
+            "default": 1200
+          },
+          "entity_condition": {
+            "type": "entity_condition"
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/ShadowFigurePowerType.java:18"
+      },
+      "viridian:shuffle_skins": {
+        "fields": {
+          "interval": {
+            "type": "int",
+            "default": 0
+          },
+          "include_self": {
+            "type": "boolean",
+            "default": false
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/ShuffleSkinsPowerType.java:18"
+      },
+      "viridian:skin": {
+        "fields": {
+          "texture": {
+            "type": "identifier"
+          },
+          "player": {
+            "type": "string"
+          },
+          "model": {
+            "type": "player_model_type"
+          },
+          "cape": {
+            "type": "identifier"
+          },
+          "priority": {
+            "type": "int",
+            "default": 0
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/SkinPowerType.java:44"
+      },
+      "viridian:transform": {
+        "fields": {
+          "entity_type": {
+            "type": "entity_type",
+            "required": true
+          },
+          "tag": {
+            "type": "nbt",
+            "default": {}
+          },
+          "key": {
+            "type": "key",
+            "default": {
+              "key": "none",
+              "continuous": false
+            }
+          },
+          "active_by_default": {
+            "type": "boolean",
+            "default": true
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/TransformPowerType.java:37"
       }
     }
   },
@@ -6574,6 +6886,32 @@
       "values": [
         "sky",
         "block"
+      ]
+    },
+    "part": {
+      "kind": "enum",
+      "values": [
+        "head",
+        "hat",
+        "body",
+        "jacket",
+        "right_arm",
+        "left_arm",
+        "right_sleeve",
+        "left_sleeve",
+        "right_leg",
+        "left_leg",
+        "right_pants",
+        "left_pants",
+        "cape",
+        "ears"
+      ]
+    },
+    "player_model_type": {
+      "kind": "enum",
+      "values": [
+        "wide",
+        "slim"
       ]
     },
     "power_actions_operation": {

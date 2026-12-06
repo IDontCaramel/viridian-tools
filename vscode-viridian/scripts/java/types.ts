@@ -86,6 +86,7 @@ export function tagType(raw: string): TypeRef | undefined {
 // enum constants of the minecraft enums the mod reads, copied from the 26.3 sources
 // (minecraft-common-26.3-sources.jar in the mod's loom cache)
 const MINECRAFT_ENUMS: Record<string, { name: string; values: string[] }> = {
+  PlayerModelType: { name: "player_model_type", values: ["wide", "slim"] },
   Direction: { name: "direction", values: ["down", "up", "north", "south", "west", "east"] },
   "Direction.Axis": { name: "axis", values: ["x", "y", "z"] },
   EquipmentSlot: {
