@@ -9,7 +9,7 @@ These docs cover **only what Viridian adds or changes**. For everything else, li
 ## What's here
 
 * **[Power types](types/power_types/index.md)**: new power types under the `viridian:` namespace, such as mob behavior, player model changes, transformation and paranoia effects.
-* **[Action types](types/entity_action_types/anger_nearby.md)**: new entity and bi-entity actions.
+* **[Action types](types/entity_action_types/index.md)**: new entity and bi-entity actions.
 * **[Adjusted powers](changes/adjusted_powers.md)**: built-in origin powers that behave differently from Origins 1.20, and why.
 * **[Phasing](changes/phasing.md)**: new optional fields for the phasing power, and the third person camera while phasing.
 * **[Other behavior changes](changes/behavior.md)**: other differences from Origins that a server may notice.

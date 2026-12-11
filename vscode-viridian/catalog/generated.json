@@ -2502,7 +2502,7 @@
         },
         "source": "power/action/MetaActions.java:118"
       },
-      "apoli:modify_crosshair": {
+      "viridian:modify_crosshair": {
         "fields": {
           "sprites": {
             "type": "list<identifier>",
