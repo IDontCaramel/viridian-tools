@@ -26,6 +26,12 @@ For the `origins:` and `apoli:` power types, see the [Origins docs](https://orig
 | [`viridian:skin`](skin.md) | Changes the holder's skin, model or cape. |
 | [`viridian:hide_model_part`](hide_model_part.md) | Hides parts of the holder's player model. |
 
+## Senses
+
+| Type | Description |
+|---|---|
+| [`viridian:entity_wallhacks`](entity_wallhacks.md) | The holder sees matching entities through walls. |
+
 ## Paranoia (client only)
 
 These only change what the **holder** sees and hears. Nobody else notices anything, and the server doesn't simulate them.

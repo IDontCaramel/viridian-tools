@@ -215,6 +215,17 @@ class Analyzer {
         }
         continue;
       }
+      if (field.spec.modOnly) {
+        this.problem(key, `"${name}" is a Viridian extension, the original Origins mod ignores it.`, "information", "mod-only");
+      }
+      const fieldType = field.type && this.schema.resolve(field.type);
+      const enumValue = fieldType?.kind === "enum" && value
+        ? value.type === "string" ? matchEnum(fieldType, String(value.value))
+          : value.type === "number" ? fieldType.values[Math.trunc(value.value as number)] : undefined
+        : undefined;
+      if (value && enumValue !== undefined && field.spec.modOnlyValues?.includes(enumValue)) {
+        this.problem(value, `"${value.value}" is a Viridian extension and won't load on the original Origins mod.`, "information", "mod-only");
+      }
       if (value) this.check(value, field.type!, `"${name}"`);
     }
   }
@@ -258,7 +269,8 @@ class Analyzer {
       this.problem(node, `Expected a whole number, ${value} is read as ${Math.trunc(value)}.`, "warning", "coerced");
     }
     if (type.min !== undefined && value < type.min) {
-      const message = type.min === 1 && type.kind === "int" ? "Expected a number of at least 1." : "Expected a number above 0.";
+      // positive types use a tiny min to mean above 0
+      const message = type.min === 0.0000001 ? "Expected a number above 0." : `Expected a number of at least ${type.min}.`;
       this.problem(node, message, "error", "invalid-value");
     }
   }

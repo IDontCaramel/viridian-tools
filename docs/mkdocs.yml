@@ -29,6 +29,7 @@ nav:
       - Power types:
           - Overview: types/power_types/index.md
           - Effect aura: types/power_types/effect_aura.md
+          - Entity wallhacks: types/power_types/entity_wallhacks.md
           - False glint: types/power_types/false_glint.md
           - Hallucinate: types/power_types/hallucinate.md
           - Hide model part: types/power_types/hide_model_part.md

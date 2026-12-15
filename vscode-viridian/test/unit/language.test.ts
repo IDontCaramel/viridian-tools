@@ -26,12 +26,25 @@ test("new Viridian powers validate their fields and skin model values", () => {
     { type: "viridian:transform", entity_type: "minecraft:zombie" },
     { type: "viridian:hide_model_part", parts: ["head", "cape"] },
     { type: "viridian:skin", model: "slim" },
-    ...["false_glint", "hallucinate", "neutral_mob", "passive_mob", "phantom_sound",
+    { type: "viridian:entity_wallhacks", pretty_outline: true, padding: 0.5, entity_condition: { type: "apoli:living" } },
+    ...["entity_wallhacks", "false_glint", "hallucinate", "neutral_mob", "passive_mob", "phantom_sound",
       "scare_mob", "shadow_figure", "shuffle_skins"].map(id => ({ type: `viridian:${id}` })),
   ]) assert.deepEqual(codes(power), ["mod-only"], power.type);
   assert.ok(codes({ type: "viridian:skin", model: "invalid" }).includes("invalid-value"));
   assert.ok(codes({ type: "viridian:transform" }).includes("missing-field"));
   assert.ok(codes({ type: "viridian:effect_aura", radius: {} }).includes("wrong-type"));
+  const padding = inspect({ type: "viridian:entity_wallhacks", padding: 0.05 }).problems.find(p => p.code === "invalid-value");
+  assert.equal(padding?.message, "Expected a number of at least 0.1.");
+});
+
+test("phasing accepts the Viridian shape, alpha and inverted render type", () => {
+  assert.deepEqual(codes({ type: "origins:phasing", render_type: "remove_blocks", shape: "sphere", alpha: 0.3 }), ["mod-only", "mod-only"]);
+  assert.deepEqual(codes({ type: "apoli:phasing", render_type: "INVERTED", view_distance: 10 }), ["mod-only"]);
+  assert.deepEqual(codes({ type: "apoli:phasing", render_type: 3 }), ["mod-only"]);
+  assert.deepEqual(codes({ type: "apoli:phasing", render_type: "InVeRtEd" }), ["mod-only"]);
+  assert.deepEqual(codes({ type: "apoli:phasing", render_type: 2 }), []);
+  assert.deepEqual(codes({ type: "apoli:phasing", render_type: "blindness", view_distance: 10 }), []);
+  assert.ok(codes({ type: "apoli:phasing", shape: "klein_bottle" }).includes("invalid-value"));
 });
 
 test("diagnostic codes distinguish rejected values, unsupported types and coercions", () => {

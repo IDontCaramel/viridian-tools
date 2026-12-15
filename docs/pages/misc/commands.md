@@ -15,7 +15,7 @@ Lets a player pick their origins again, without an admin. This uses up one of th
 
 `/origin changes` shows how many changes the player has left.
 
-Players get no changes by default, so the command does nothing until a server sets an allowance with [`defaultOriginChanges`](configuration.md#defaultoriginchanges) or the commands below.
+Players get no changes by default, so the command does nothing until a server sets an allowance with [`defaultOriginChanges`](configuration.md#defaultoriginchanges) or the commands below. Players with the `viridian.command.originchanges` [permission](permissions.md) or permission level 2 can always use it, and it doesn't count against their changes.
 
 It fails while the player still has an origin to pick, or when no layer has another origin to choose.
 

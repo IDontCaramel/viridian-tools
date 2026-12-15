@@ -51,6 +51,10 @@ export interface FieldSpec {
   description?: string;
   // accepted without a warning but never read, like the leftover "name" of modifiers. not offered in completions
   ignored?: boolean;
+  // viridian only field on an origins or apoli type, the original mod ignores it
+  modOnly?: boolean;
+  // viridian only enum values, the original mod refuses them
+  modOnlyValues?: string[];
 }
 
 export interface TypeEntry {

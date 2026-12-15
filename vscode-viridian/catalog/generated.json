@@ -580,7 +580,7 @@
             "required": true
           }
         },
-        "source": "power/condition/DataEntityConditions.java:79"
+        "source": "power/condition/DataEntityConditions.java:80"
       },
       "apoli:on_block": {
         "fields": {
@@ -2351,7 +2351,7 @@
             "default": true
           }
         },
-        "source": "power/action/ExplosionActions.java:96"
+        "source": "power/action/ExplosionActions.java:95"
       },
       "apoli:extinguish": {
         "fields": {},
@@ -2501,27 +2501,6 @@
           }
         },
         "source": "power/action/MetaActions.java:118"
-      },
-      "viridian:modify_crosshair": {
-        "fields": {
-          "sprites": {
-            "type": "list<identifier>",
-            "required": true
-          },
-          "frame_length": {
-            "type": "int",
-            "required": true
-          },
-          "toggle": {
-            "type": "boolean",
-            "default": false
-          },
-          "scale": {
-            "type": "float",
-            "default": 1
-          }
-        },
-        "source": "power/action/ModifyCrosshairAction.java:25"
       },
       "apoli:modify_death_ticks": {
         "fields": {
@@ -3045,6 +3024,27 @@
           }
         },
         "source": "power/action/MobAngerActions.java:44"
+      },
+      "viridian:modify_crosshair": {
+        "fields": {
+          "sprites": {
+            "type": "list<identifier>",
+            "required": true
+          },
+          "frame_length": {
+            "type": "int",
+            "required": true
+          },
+          "toggle": {
+            "type": "boolean",
+            "default": false
+          },
+          "scale": {
+            "type": "float",
+            "default": 1
+          }
+        },
+        "source": "power/action/ModifyCrosshairAction.java:25"
       }
     },
     "bientity_action": {
@@ -3411,7 +3411,7 @@
             "default": false
           }
         },
-        "source": "power/action/ExplosionActions.java:105"
+        "source": "power/action/ExplosionActions.java:104"
       },
       "apoli:if_else": {
         "fields": {
@@ -5687,11 +5687,19 @@
           "phase_down_condition": {
             "type": "entity_condition"
           },
+          "shape": {
+            "type": "shape",
+            "defaultText": "render==RenderType.INVERTED?Shape.SPHERE:null"
+          },
+          "alpha": {
+            "type": "float",
+            "default": 0
+          },
           "condition": {
             "type": "entity_condition"
           }
         },
-        "source": "power/type/PhasingPowerType.java:24"
+        "source": "power/type/PhasingPowerType.java:27"
       },
       "apoli:prevent_being_used": {
         "fields": {
@@ -6093,7 +6101,7 @@
             "type": "entity_condition"
           }
         },
-        "source": "power/type/ResourcePowerType.java:23"
+        "source": "power/type/ResourcePowerType.java:22"
       },
       "apoli:restrict_armor": {
         "fields": {},
@@ -6478,6 +6486,28 @@
         },
         "source": "power/type/EffectAuraPowerType.java:48"
       },
+      "viridian:entity_wallhacks": {
+        "fields": {
+          "entity_condition": {
+            "type": "entity_condition"
+          },
+          "bientity_condition": {
+            "type": "bientity_condition"
+          },
+          "pretty_outline": {
+            "type": "boolean",
+            "default": false
+          },
+          "padding": {
+            "type": "any",
+            "default": 0.75
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/EntityWallhacksPowerType.java:30"
+      },
       "viridian:false_glint": {
         "fields": {
           "chance": {
@@ -6579,7 +6609,7 @@
         "fields": {
           "sounds": {
             "type": "list<sound_event>",
-            "defaultText": "List.of(SoundEvents.CREEPER_PRIMED,SoundEvents.ZOMBIE_AMBIENT,SoundEvents.SKELETON_AMBIENT,SoundEvents.SPIDER_AMBIENT,SoundEvents.ENDERMAN_AMBIENT,SoundEvents.STONE_STEP,SoundEvents.WOODEN_DOOR_OPEN,SoundEvents.AMBIENT_CAVE.value())"
+            "defaultText": "List.of(SoundEvents.CREEPER_PRIMED,SoundEvents.ZOMBIE_AMBIENT,SoundEvents.SKELETON_AMBIENT,SoundEvents.SPIDER_AMBIENT,SoundEvents.ENDERMAN_AMBIENT,SoundEvents.STONE.stepSound().orElseThrow().value(),SoundEvents.WOODEN_DOOR_OPEN,SoundEvents.AMBIENT_CAVE.value())"
           },
           "interval": {
             "type": "int",
@@ -6609,7 +6639,7 @@
             "type": "entity_condition"
           }
         },
-        "source": "power/type/PhantomSoundPowerType.java:26"
+        "source": "power/type/PhantomSoundPowerType.java:27"
       },
       "viridian:scare_mob": {
         "fields": {
@@ -6948,7 +6978,8 @@
       "values": [
         "blindness",
         "remove_blocks",
-        "none"
+        "none",
+        "inverted"
       ]
     },
     "result": {

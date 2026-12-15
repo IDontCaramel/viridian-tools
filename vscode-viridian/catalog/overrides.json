@@ -54,6 +54,31 @@
       },
       "apoli:attacker_action_when_hit": {
         "fields": { "target_condition": null }
+      },
+      "apoli:phasing": {
+        "fields": {
+          "render_type": {
+            "modOnlyValues": ["inverted"],
+            "description": "`inverted` is Viridian only. The original Origins mod refuses it and the power won't load."
+          },
+          "shape": {
+            "modOnly": true,
+            "defaultText": "sphere with render_type inverted, otherwise none",
+            "description": "Viridian only. With `remove_blocks` or `inverted`, hides the blocks the player can phase through within `view_distance` of their eyes, in this shape, while their eyes are inside one. Without it, `remove_blocks` only hides the block at the eyes."
+          },
+          "alpha": {
+            "modOnly": true,
+            "description": "Viridian only. With `remove_blocks` and a `shape`, how visible the hidden blocks stay, from 0 (gone) to 1. Values outside 0 to 1 are refused. Ignored with `inverted`."
+          }
+        }
+      },
+      "viridian:entity_wallhacks": {
+        "fields": {
+          "padding": {
+            "type": { "kind": "float", "min": 0.1 },
+            "description": "With `pretty_outline`, how much bigger than the entity the hole in the wall is. At least 0.1."
+          }
+        }
       }
     },
     "entity_action": {
