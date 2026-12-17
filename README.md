@@ -4,7 +4,7 @@ This repository includes tools for making Viridian Origins datapacks. This guide
 
 ## VS Code extension
 
-The extension helps edit Origins and Apoli datapack files for Viridian Origins on Minecraft 26.3. It reports errors and warnings, suggests valid fields and values, shows field and type docs on hover, and lets you jump between definitions and references.
+The extension helps edit Origins and Apoli datapack files for Viridian Origins on Minecraft 26.4. It reports errors and warnings, suggests valid fields and values, shows field and type docs on hover, and lets you jump between definitions and references.
 
 ### Run the extension
 
@@ -26,7 +26,7 @@ As you edit origins, layers, powers, badges, and global power sets, the extensio
 
 Open the command palette with **Ctrl+Shift+P** on Windows or Linux, or **Cmd+Shift+P** on macOS:
 
-- **Viridian: New Datapack** creates a Minecraft 26.3 datapack with `pack.mcmeta`.
+- **Viridian: New Datapack** creates a Minecraft 26.4 datapack with `pack.mcmeta`.
 - **Viridian: New Origin, Layer or Power** creates one of those files in a datapack. You can also choose it from a folder's Explorer context menu.
 - **Viridian: Re-index Datapacks** rebuilds the workspace index.
 - **Viridian: Open Zipped Datapack** opens a zip for browsing. Zip files are read-only. Extract the pack to edit it.
@@ -56,3 +56,7 @@ cd docs
 pip install -r requirements.txt
 mkdocs serve
 ```
+
+## Browser workshop
+
+[Open Viridian Workshop](https://idontcaramel.github.io/viridian-tools/workshop/) to create or edit a datapack in your browser. See `viridian-workshop/README.md` for local setup.

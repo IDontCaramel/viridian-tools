@@ -4,7 +4,7 @@
 
 Makes the holder look like another entity, such as a pig or a zombie. Every player sees the same thing.
 
-The transformation is only visual. The holder keeps their own hitbox, eye height, first person hands and sounds, and mobs still react to them as a player.
+Transformed players use the chosen entity's hitbox and eye height, including size changes from NBT such as a baby variant. Their own scale still applies. First person hands and sounds stay the same, and mobs still react to them as a player.
 
 Type ID: `viridian:transform`
 
@@ -15,7 +15,7 @@ Field | Type | Default | Description
 `entity_type` | [Identifier][id] | | The entity to look like, like `minecraft:pig`.
 `tag` | [NBT][nbt] | `{}` | NBT applied to the look-alike, the same way as in [`apoli:spawn_entity`](https://origins.readthedocs.io/en/latest/types/entity_action_types/spawn_entity/). Use it for things like a baby zombie.
 `key` | [Key][key] | `"none"` | A key that toggles the transformation. With the default, it can't be toggled.
-`active_by_default` | [Boolean][bool] | `true` | Whether the holder starts out transformed when the power is granted. Only matters when the power has a `key`.
+`active_by_default` | [Boolean][bool] | `true` | Whether the holder starts out transformed when the power is granted. Set a `key` to let them toggle it afterward.
 `condition` | [Entity Condition Type][econd] | _optional_ | If set, the holder is only transformed while they meet this condition.
 
 ### Examples
@@ -47,6 +47,7 @@ The holder can press their primary ability key to turn into a baby zombie, and p
 
 * [`apoli:power_active`](https://origins.readthedocs.io/en/latest/types/entity_condition_types/power_active/) is true while the holder is transformed.
 * The toggle state is saved and kept through `/reload`.
+* Turning back, losing the power or failing its `condition` restores the player's normal hitbox and eye height.
 * Animations that come from the mob's own AI (like a chicken flapping its wings) don't play.
 * Entities that can't exist on their own, like players and fishing bobbers, can't be used. The holder is drawn normally and a warning is logged.
 * While transformed, [`viridian:skin`](skin.md), [`viridian:hide_model_part`](hide_model_part.md) and [`apoli:model_color`](https://origins.readthedocs.io/en/latest/types/power_types/model_color/) don't show.

@@ -22,7 +22,7 @@ For the `origins:` and `apoli:` power types, see the [Origins docs](https://orig
 
 | Type | Description |
 |---|---|
-| [`viridian:transform`](transform.md) | Makes the holder look like another entity. |
+| [`viridian:transform`](transform.md) | Transforms the holder into another entity, including its hitbox and eye height for players. |
 | [`viridian:skin`](skin.md) | Changes the holder's skin, model or cape. |
 | [`viridian:hide_model_part`](hide_model_part.md) | Hides parts of the holder's player model. |
 

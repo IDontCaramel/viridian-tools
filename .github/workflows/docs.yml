@@ -1,10 +1,11 @@
-name: Deploy docs
+name: Deploy docs and workshop
 
 on:
   push:
     branches: [main]
     paths:
       - 'docs/**'
+      - 'viridian-workshop/**'
       - '.github/workflows/docs.yml'
   workflow_dispatch:
 
@@ -15,21 +16,34 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: docs
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -r requirements.txt
-      - run: mkdocs build
+      - run: pip install -r docs/requirements.txt
+      - run: python -m mkdocs build --config-file docs/mkdocs.yml
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: viridian-workshop/package-lock.json
+      - run: npm ci
+        working-directory: viridian-workshop
+      - run: npm test
+        working-directory: viridian-workshop
+      - run: npm run assets
+        working-directory: viridian-workshop
+      - run: npm run build
+        working-directory: viridian-workshop
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}/workshop/
+      - run: mkdir -p docs/site/workshop && cp -R viridian-workshop/dist/. docs/site/workshop/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

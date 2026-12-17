@@ -6736,7 +6736,7 @@
             "type": "entity_condition"
           }
         },
-        "source": "power/type/TransformPowerType.java:37"
+        "source": "power/type/TransformPowerType.java:43"
       }
     }
   },

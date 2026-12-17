@@ -27,7 +27,6 @@ coverage/
 # temporary integration workspaces
 .it-*/
 
-/viridian-workshop/
 
 # docs build output
 docs/site/

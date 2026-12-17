@@ -4,7 +4,7 @@ import type { DocumentKind } from "../catalog/types.ts";
 import { classifyPath, pathFor } from "../datapack/paths.ts";
 import { initialDocument } from "./scaffolds.ts";
 
-export const PACK_METADATA = { pack: { description: "A Viridian Origins datapack", min_format: 121, max_format: 121 } };
+export const PACK_METADATA = { pack: { description: "A Viridian Origins datapack", min_format: 129, max_format: 129 } };
 const encoder = new TextEncoder();
 async function exists(uri: vscode.Uri): Promise<boolean> {
   try { await vscode.workspace.fs.stat(uri); return true; } catch { return false; }

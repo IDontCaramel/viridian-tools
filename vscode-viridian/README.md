@@ -1,6 +1,6 @@
 # Viridian Origins for VS Code
 
-Language tools for Origins/Apoli datapacks targeting Viridian Origins on Minecraft 26.3. The extension reads the mod's catalog and provides validation, completion, hover documentation, go-to-definition and find-references for origins, layers, powers, badges and global power sets.
+Language tools for Origins/Apoli datapacks targeting Viridian Origins on Minecraft 26.4. The extension reads the mod's catalog and provides validation, completion, hover documentation, go-to-definition and find-references for origins, layers, powers, badges and global power sets.
 
 Open a folder containing a datapack with `pack.mcmeta`. Packs can be nested inside a larger workspace. Definitions and references are resolved across all indexed packs in the workspace, including merged origin layers and sub-powers of `apoli:multiple`. Built-in mod identifiers are available for completion and reference checks, but have no source location.
 
@@ -36,7 +36,7 @@ npm test
 
 Use the command palette:
 
-- **Viridian: New Datapack** creates a new folder with `pack.mcmeta` for Minecraft 26.3, data pack format 121.
+- **Viridian: New Datapack** creates a new folder with `pack.mcmeta` for Minecraft 26.4, data pack format 129.
 - **Viridian: New Origin, Layer or Power** creates a file in an existing pack. It is also available from folder context menus.
 - **Viridian: Re-index Datapacks** rebuilds the workspace index.
 - **Viridian: Open Zipped Datapack** lets you browse a zip without extracting it. Files open read-only. Extract the pack to edit it.
