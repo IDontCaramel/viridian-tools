@@ -79,6 +79,26 @@
             "description": "With `pretty_outline`, how much bigger than the entity the hole in the wall is. At least 0.1."
           }
         }
+      },
+      "viridian:freeze": {
+        "description": "Unreleased mod-only power from 66-freeze. Not available in the current mod release or main. Stop a player from moving or turning."
+      },
+      "viridian:flap": {
+        "description": "Unreleased mod-only power from t3/midair-jump-power. Not available in the current mod release or main. Jump again in midair.",
+        "fields": {
+          "cooldown": {
+            "type": { "kind": "double", "min": 0 },
+            "description": "Seconds between flaps, not ticks. Rounded up to whole ticks."
+          },
+          "max_jumps": {
+            "type": { "kind": "int", "min": 0 },
+            "description": "How many flaps the holder gets before landing. `0` means no limit. The mod refuses fractions."
+          },
+          "recharge_power": {
+            "type": "power_id",
+            "description": "A cooldown power that has to be ready to flap. It starts its cooldown once all `max_jumps` flaps are used. Ignored when `max_jumps` is `0`."
+          }
+        }
       }
     },
     "entity_action": {

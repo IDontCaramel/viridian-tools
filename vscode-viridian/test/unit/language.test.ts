@@ -27,7 +27,9 @@ test("new Viridian powers validate their fields and skin model values", () => {
     { type: "viridian:hide_model_part", parts: ["head", "cape"] },
     { type: "viridian:skin", model: "slim" },
     { type: "viridian:entity_wallhacks", pretty_outline: true, padding: 0.5, entity_condition: { type: "apoli:living" } },
-    ...["entity_wallhacks", "false_glint", "hallucinate", "neutral_mob", "passive_mob", "phantom_sound",
+    { type: "viridian:flap", cooldown: 0.5, max_jumps: 2, recharge_power: "origins:launch_into_air" },
+    { type: "viridian:freeze", movement: false, head_movement: true, invulnerable: true },
+    ...["entity_wallhacks", "flap", "freeze", "false_glint", "hallucinate", "neutral_mob", "passive_mob", "phantom_sound",
       "scare_mob", "shadow_figure", "shuffle_skins"].map(id => ({ type: `viridian:${id}` })),
   ]) assert.deepEqual(codes(power), ["mod-only"], power.type);
   assert.ok(codes({ type: "viridian:skin", model: "invalid" }).includes("invalid-value"));
@@ -35,6 +37,9 @@ test("new Viridian powers validate their fields and skin model values", () => {
   assert.ok(codes({ type: "viridian:effect_aura", radius: {} }).includes("wrong-type"));
   const padding = inspect({ type: "viridian:entity_wallhacks", padding: 0.05 }).problems.find(p => p.code === "invalid-value");
   assert.equal(padding?.message, "Expected a number of at least 0.1.");
+  assert.ok(codes({ type: "viridian:flap", cooldown: -0.5 }).includes("invalid-value"));
+  assert.ok(codes({ type: "viridian:flap", max_jumps: -1 }).includes("invalid-value"));
+  assert.ok(codes({ type: "viridian:flap", max_jumps: 1.5 }).includes("coerced"));
 });
 
 test("phasing accepts the Viridian shape, alpha and inverted render type", () => {

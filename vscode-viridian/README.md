@@ -10,7 +10,7 @@ JSON, JSONC and JSON5 files are supported where the mod accepts them. Global pow
 
 Download the latest `.vsix` file from [GitHub Releases](https://github.com/IDontCaramel/viridian-tools/releases). In VS Code, open the Extensions view, choose the `...` menu, and select **Install from VSIX...**.
 
-The extension checks GitHub when activated and once a day while running. It notifies you once per newer stable extension release that includes a VSIX. Choose **Open Release**, download the VSIX, and use **Install from VSIX...** to update. You can also run **Viridian: Check for Updates** at any time. Disable automatic checks in the `viridian.updates.checkAutomatically` setting. Automatic check failures are logged in the Viridian output channel without interrupting editing.
+The extension checks GitHub when activated and once a day while running. It notifies you once per newer stable extension release that includes a VSIX. Choose **Update Now** to download that VSIX and install it, then reload the window when VS Code asks. If the install fails, the notification links to the release so you can download the VSIX and use **Install from VSIX...** instead. **Open Release** opens the release page without installing anything. You can also run **Viridian: Check for Updates** at any time. Disable automatic checks in the `viridian.updates.checkAutomatically` setting. Automatic check failures are logged in the Viridian output channel without interrupting editing.
 
 To publish a new release, update the extension version in `package.json` and `package-lock.json`, then push a matching tag such as `vscode-v0.1.0`. GitHub Actions builds and attaches the VSIX to a release.
 

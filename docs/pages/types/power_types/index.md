@@ -12,6 +12,13 @@ For the `origins:` and `apoli:` power types, see the [Origins docs](https://orig
 | [`viridian:neutral_mob`](neutral_mob.md) | Matching mobs leave the holder alone until the holder attacks them. |
 | [`viridian:scare_mob`](scare_mob.md) | Matching mobs run away from the holder, like creepers from cats. |
 
+## Movement
+
+| Type | Description |
+|---|---|
+| [`viridian:flap`](flap.md) | The holder can jump again in the air, with an optional limit and recharge. |
+| [`viridian:freeze`](freeze.md) | Stops a player from moving or looking around, optionally making them take no damage. |
+
 ## Effects on others
 
 | Type | Description |

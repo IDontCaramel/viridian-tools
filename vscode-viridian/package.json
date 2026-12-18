@@ -111,7 +111,7 @@
           "type": "boolean",
           "default": true,
           "scope": "application",
-          "description": "Check GitHub daily for new extension releases and notify once per version. Updates are installed manually from VSIX."
+          "description": "Check GitHub daily for new extension releases and notify once per version. Choose Update Now in the notification to install the release VSIX."
         }
       }
     }

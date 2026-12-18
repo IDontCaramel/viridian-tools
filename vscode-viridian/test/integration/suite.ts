@@ -4,6 +4,7 @@ import Mocha from "mocha";
 import { renderOriginPreview } from "../../src/features/preview.ts";
 import { DatapackIndex } from "../../src/datapack/index.ts";
 import { loadCatalog } from "../../src/catalog/load.ts";
+import { installRelease } from "../../src/features/updates.ts";
 
 const pause = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 async function until(check: () => boolean): Promise<void> {
@@ -94,6 +95,33 @@ export async function run(): Promise<void> {
       assert.ok((await vscode.workspace.fs.stat(origin)).permissions! & vscode.FilePermission.Readonly);
       await assert.rejects(async () => vscode.workspace.fs.writeFile(origin, new TextEncoder().encode("{}")));
       assert.ok(!vscode.languages.getDiagnostics(origin).some(d => d.code === "missing-reference"));
+    });
+    test("update now installs the downloaded VSIX and removes the download", async () => {
+      const storage = vscode.Uri.joinPath(root, "storage");
+      const updates = vscode.Uri.joinPath(storage, "updates");
+      const bytes = await vscode.workspace.fs.readFile(vscode.Uri.file(process.env.VIRIDIAN_TEST_VSIX!));
+      const downloadUrl = "https://github.com/IDontCaramel/viridian-tools/releases/download/vscode-v1.0.0/vscode-viridian-1.0.0.vsix";
+      const release = (data: Uint8Array, size = data.length) => ({
+        version: "1.0.0", url: "https://github.com/IDontCaramel/viridian-tools/releases/tag/vscode-v1.0.0",
+        vsix: { name: "vscode-viridian-1.0.0.vsix", downloadUrl, size },
+      });
+      const serve = (data: Uint8Array, urls: string[] = []): typeof fetch => async url => { urls.push(String(url)); return new Response(data); };
+      const installed = async () => (await vscode.workspace.fs.readDirectory(vscode.Uri.file(process.env.VIRIDIAN_TEST_EXTENSIONS!)))
+        .map(([name]) => name).filter(name => name.startsWith("viridian-test.viridian-update-fixture"));
+      const leftovers = async () => (await vscode.workspace.fs.readDirectory(updates).then(undefined, () => [])).length;
+
+      await assert.rejects(installRelease(release(bytes, bytes.length + 1), storage, serve(bytes)), /GitHub listed/);
+      await assert.rejects(installRelease(release(bytes), storage, async () => new Response("", { status: 404 })), /HTTP 404/);
+      const corrupt = new Uint8Array(bytes.length); corrupt.set([0x50, 0x4b, 0x03, 0x04]);
+      await assert.rejects(installRelease(release(corrupt), storage, serve(corrupt)));
+      assert.deepEqual(await installed(), []);
+      assert.equal(await leftovers(), 0);
+
+      const urls: string[] = [];
+      await installRelease(release(bytes), storage, serve(bytes, urls));
+      assert.deepEqual(urls, [downloadUrl]);
+      assert.deepEqual(await installed(), ["viridian-test.viridian-update-fixture-1.0.0"]);
+      assert.equal(await leftovers(), 0);
     });
   });
   await new Promise<void>((resolve, reject) => mocha.run(failures => failures ? reject(new Error(`${failures} integration tests failed`)) : resolve()));

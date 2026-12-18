@@ -31,6 +31,8 @@ nav:
           - Effect aura: types/power_types/effect_aura.md
           - Entity wallhacks: types/power_types/entity_wallhacks.md
           - False glint: types/power_types/false_glint.md
+          - Flap: types/power_types/flap.md
+          - Freeze: types/power_types/freeze.md
           - Hallucinate: types/power_types/hallucinate.md
           - Hide model part: types/power_types/hide_model_part.md
           - Neutral mob: types/power_types/neutral_mob.md
