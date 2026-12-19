@@ -145,10 +145,10 @@
       "apoli:drop_inventory": { "fields": { "power": { "type": "power_id" } } },
       "apoli:modify_inventory": { "fields": { "power": { "type": "power_id" } } },
       "apoli:replace_inventory": { "fields": { "power": { "type": "power_id" } } },
-  "apoli:dimension_shift": {
+  "viridian:dimension_shift": {
     "description": "Viridian-only dimension travel action. Requires Viridian Origins 1.4.0."
   },
-  "apoli:return_shift": {
+  "viridian:return_shift": {
     "description": "Viridian-only dimension travel action. Requires Viridian Origins 1.4.0."
   }
 },
@@ -156,7 +156,7 @@
       "apoli:remove_from_set": {
         "fields": { "time_limit": null }
       },
-  "apoli:dimension_shift": {
+  "viridian:dimension_shift": {
     "description": "Viridian-only dimension travel action. Requires Viridian Origins 1.4.0."
   }
 },

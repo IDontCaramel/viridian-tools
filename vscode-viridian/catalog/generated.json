@@ -2235,18 +2235,6 @@
         },
         "source": "power/action/MetaActions.java:63"
       },
-      "apoli:dimension_shift": {
-        "fields": {
-          "target_dimension": {
-            "type": "dimension",
-            "required": true
-          },
-          "decay": {
-            "type": "positive_int"
-          }
-        },
-        "source": "power/action/EntityActions.java:198"
-      },
       "apoli:dismount": {
         "fields": {},
         "source": "power/action/EntityActions.java:196"
@@ -2790,15 +2778,6 @@
         },
         "source": "power/action/InventoryActions.java:126"
       },
-      "apoli:return_shift": {
-        "fields": {
-          "to_prev_coords": {
-            "type": "boolean",
-            "default": true
-          }
-        },
-        "source": "power/action/EntityActions.java:226"
-      },
       "apoli:revoke_advancement": {
         "fields": {
           "advancement": {
@@ -3046,6 +3025,18 @@
         },
         "source": "power/action/MobAngerActions.java:44"
       },
+      "viridian:dimension_shift": {
+        "fields": {
+          "target_dimension": {
+            "type": "dimension",
+            "required": true
+          },
+          "decay": {
+            "type": "positive_int"
+          }
+        },
+        "source": "power/action/EntityActions.java:198"
+      },
       "viridian:modify_crosshair": {
         "fields": {
           "sprites": {
@@ -3066,6 +3057,15 @@
           }
         },
         "source": "power/action/ModifyCrosshairAction.java:25"
+      },
+      "viridian:return_shift": {
+        "fields": {
+          "to_prev_coords": {
+            "type": "boolean",
+            "default": true
+          }
+        },
+        "source": "power/action/EntityActions.java:226"
       }
     },
     "bientity_action": {
@@ -3193,25 +3193,6 @@
         },
         "source": "power/action/MetaActions.java:63"
       },
-      "apoli:dimension_shift": {
-        "fields": {
-          "target_dimension": {
-            "type": "dimension",
-            "required": true
-          },
-          "clamp_target_to_structure": {
-            "type": "boolean",
-            "default": true
-          },
-          "actor_decay": {
-            "type": "positive_int"
-          },
-          "target_decay": {
-            "type": "positive_int"
-          }
-        },
-        "source": "power/action/BiEntityActions.java:79"
-      },
       "apoli:if_else": {
         "fields": {
           "condition": {
@@ -3326,6 +3307,25 @@
           }
         },
         "source": "power/action/MobAngerActions.java:36"
+      },
+      "viridian:dimension_shift": {
+        "fields": {
+          "target_dimension": {
+            "type": "dimension",
+            "required": true
+          },
+          "clamp_target_to_structure": {
+            "type": "boolean",
+            "default": true
+          },
+          "actor_decay": {
+            "type": "positive_int"
+          },
+          "target_decay": {
+            "type": "positive_int"
+          }
+        },
+        "source": "power/action/BiEntityActions.java:79"
       }
     },
     "block_action": {

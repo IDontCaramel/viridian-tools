@@ -2,7 +2,7 @@
 
 Returns a player from a previous shift. This action is a Viridian-only addition.
 
-Type ID: `apoli:return_shift`
+Type ID: `viridian:return_shift`
 
 Field | Type | Default | Description
 -----|------|---------|------------
@@ -11,7 +11,7 @@ Field | Type | Default | Description
 Example:
 
 ```json
-{"type":"apoli:return_shift"}
+{"type":"viridian:return_shift"}
 ```
 
 See [custom dimensions](../../misc/dimensions.md) for setup and destination safety checks.

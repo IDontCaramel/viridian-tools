@@ -42,6 +42,22 @@ test("new Viridian powers validate their fields and skin model values", () => {
   assert.ok(codes({ type: "viridian:flap", max_jumps: 1.5 }).includes("coerced"));
 });
 
+test("dimension actions use Viridian ids and report compatibility", () => {
+  for (const [field, action] of [
+    ["entity_action", { type: "viridian:dimension_shift", target_dimension: "demo:copy" }],
+    ["entity_action", { type: "viridian:return_shift" }],
+    ["bientity_action", { type: "viridian:dimension_shift", target_dimension: "demo:rooms" }],
+  ] as const) {
+    const power = field === "entity_action"
+      ? { type: "apoli:action_on_callback", entity_action_gained: action }
+      : { type: "apoli:action_on_hit", bientity_action: action };
+    assert.deepEqual(codes(power), ["mod-only"]);
+    assert.ok(codes({ ...power, [field === "entity_action" ? "entity_action_gained" : field]: {
+      ...action, type: action.type.replace("viridian:", "apoli:"),
+    } }).includes("unknown-type"));
+  }
+});
+
 test("phasing accepts the Viridian shape, alpha and inverted render type", () => {
   assert.deepEqual(codes({ type: "origins:phasing", render_type: "remove_blocks", shape: "sphere", alpha: 0.3 }), ["mod-only", "mod-only"]);
   assert.deepEqual(codes({ type: "apoli:phasing", render_type: "INVERTED", view_distance: 10 }), ["mod-only"]);

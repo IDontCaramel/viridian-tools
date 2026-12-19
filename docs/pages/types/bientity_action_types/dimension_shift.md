@@ -2,7 +2,7 @@
 
 Moves a player actor and a target entity into a dimension together. This action is a Viridian-only addition.
 
-Type ID: `apoli:dimension_shift`
+Type ID: `viridian:dimension_shift`
 
 Field | Type | Default | Description
 -----|------|---------|------------
@@ -14,7 +14,7 @@ Field | Type | Default | Description
 Example:
 
 ```json
-{"type":"apoli:dimension_shift","target_dimension":"demo:rooms","actor_decay":200,"target_decay":200}
+{"type":"viridian:dimension_shift","target_dimension":"demo:rooms","actor_decay":200,"target_decay":200}
 ```
 
 See [custom dimensions](../../misc/dimensions.md) for setup and destination safety checks.

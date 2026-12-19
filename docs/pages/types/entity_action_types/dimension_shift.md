@@ -2,7 +2,7 @@
 
 Moves a player into another dimension. This action is a Viridian-only addition.
 
-Type ID: `apoli:dimension_shift`
+Type ID: `viridian:dimension_shift`
 
 Field | Type | Default | Description
 -----|------|---------|------------
@@ -12,7 +12,7 @@ Field | Type | Default | Description
 Example:
 
 ```json
-{"type":"apoli:dimension_shift","target_dimension":"demo:copy","decay":200}
+{"type":"viridian:dimension_shift","target_dimension":"demo:copy","decay":200}
 ```
 
 See [custom dimensions](../../misc/dimensions.md) for setup and destination safety checks.

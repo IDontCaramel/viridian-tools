@@ -14,6 +14,10 @@ Clients and servers check during login that they run exactly the same Viridian v
 
 On the view origin screen, press Up, Up, Down, Down, Left, Right, Left, Right, A, B to make the screen bounce around the window. Its buttons stay clickable while it moves. Closing the screen stops the effect. The origin chooser does not use this effect.
 
+## Movement while choosing an origin
+
+Players cannot move until they have chosen an origin for every required layer. Closing the chooser does not release them. Walking, gravity and knockback stay blocked until selection is complete.
+
 ## Origin chooser overview
 
 Since Viridian 1.5.0, choosing an origin starts with a card list when the layer has more than one option. Click a card to read that origin's powers, then select it. A layer with only one option opens that origin directly.
