@@ -6,9 +6,7 @@ Lets the holder jump again while in the air by pressing the jump key. Each flap 
 
 Type ID: `viridian:flap`
 
-!!! warning "Unreleased"
-
-    This power is available on the mod's `t3/midair-jump-power` branch. It is not in the current release or `main`.
+Available in Viridian 1.5.0 on Minecraft 26.4. This power is Viridian-only.
 
 ### Fields
 
@@ -69,6 +67,7 @@ The holder gets three flaps, at most one every half second. After the third, `ex
 * The jump key is fixed. Flap powers don't take a `key` field.
 * Flapping does nothing on the ground, so a normal jump still works as usual.
 * Jump Boost doesn't make flaps higher.
+* Players with an active flap power keep their sprint-jump horizontal speed while sprinting in the air. Landing or hitting a wall ends this effect.
 * With `recharge_power`, landing doesn't reset the count. The count only resets when the recharge power's cooldown starts.
 * If `recharge_power` names a power the holder doesn't have, or one that isn't a cooldown power, the holder can't flap at all. The power still loads.
 * The number of flaps used is saved, so leaving and rejoining in midair doesn't give them back.

@@ -80,11 +80,38 @@
           }
         }
       },
+      "viridian:modify_elytra_flight": {
+        "description": "Viridian-only. Changes existing Elytra gliding without granting flight. Active drag and speed multipliers stack; the lowest velocity cap wins.",
+        "fields": {
+          "drag": {
+            "type": {
+              "kind": "double",
+              "min": 0
+            },
+            "description": "Multiplies normal drag loss. 1 keeps normal drag; 0 removes it."
+          },
+          "speed": {
+            "type": {
+              "kind": "double",
+              "min": 0
+            },
+            "description": "Multiplies horizontal speed gains before drag. Steering and braking still work."
+          },
+          "max_velocity": {
+            "type": {
+              "kind": "double",
+              "min": 0
+            },
+            "defaultText": "uncapped",
+            "description": "Maximum total glide velocity in blocks per tick, including vertical movement. Later boosts can exceed it until the next glide step."
+          }
+        }
+      },
       "viridian:freeze": {
-        "description": "Unreleased mod-only power from 66-freeze. Not available in the current mod release or main. Stop a player from moving or turning."
+        "description": "Viridian-only. Stops player movement or looking around, with optional invulnerability. Available in Viridian 1.5.0."
       },
       "viridian:flap": {
-        "description": "Unreleased mod-only power from t3/midair-jump-power. Not available in the current mod release or main. Jump again in midair.",
+        "description": "Viridian-only. Jump again in midair, with an optional jump limit and recharge power. Available in Viridian 1.5.0.",
         "fields": {
           "cooldown": {
             "type": { "kind": "double", "min": 0 },

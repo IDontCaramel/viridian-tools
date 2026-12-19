@@ -8,9 +8,7 @@ This is a different type from [`apoli:freeze`](https://origins.readthedocs.io/en
 
 Type ID: `viridian:freeze`
 
-!!! warning "Unreleased"
-
-    This power is available on the mod's `66-freeze` branch. It is not in the current release or `main`.
+Available in Viridian 1.5.0 on Minecraft 26.4. This power is Viridian-only.
 
 ### Fields
 

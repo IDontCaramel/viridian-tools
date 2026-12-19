@@ -18,6 +18,7 @@ For the `origins:` and `apoli:` power types, see the [Origins docs](https://orig
 |---|---|
 | [`viridian:flap`](flap.md) | The holder can jump again in the air, with an optional limit and recharge. |
 | [`viridian:freeze`](freeze.md) | Stops a player from moving or looking around, optionally making them take no damage. |
+| [`viridian:modify_elytra_flight`](modify_elytra_flight.md) | Changes Elytra drag, horizontal acceleration and maximum glide velocity. |
 
 ## Effects on others
 

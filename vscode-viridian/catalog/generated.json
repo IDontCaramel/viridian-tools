@@ -6567,6 +6567,45 @@
         },
         "source": "power/type/FalseGlintPowerType.java:20"
       },
+      "viridian:flap": {
+        "fields": {
+          "cooldown": {
+            "type": "double",
+            "default": 0.2
+          },
+          "max_jumps": {
+            "type": "double",
+            "default": 0
+          },
+          "recharge_power": {
+            "type": "identifier"
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/FlapPowerType.java:26"
+      },
+      "viridian:freeze": {
+        "fields": {
+          "movement": {
+            "type": "boolean",
+            "default": true
+          },
+          "head_movement": {
+            "type": "boolean",
+            "default": true
+          },
+          "invulnerable": {
+            "type": "boolean",
+            "default": false
+          },
+          "condition": {
+            "type": "entity_condition"
+          }
+        },
+        "source": "power/type/PlayerFreezePowerType.java:18"
+      },
       "viridian:hallucinate": {
         "fields": {
           "entity_types": {
@@ -7190,6 +7229,7 @@
       "origins:fall_immunity",
       "origins:fire_immunity",
       "origins:flame_particles",
+      "origins:flap",
       "origins:fragile",
       "origins:fresh_air",
       "origins:hotblooded",
@@ -7251,7 +7291,8 @@
       "origins:human",
       "origins:merling",
       "origins:phantom",
-      "origins:shulk"
+      "origins:shulk",
+      "origins:testing"
     ],
     "layers": [
       "origins:origin"

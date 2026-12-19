@@ -274,47 +274,6 @@
           "suffix": { "type": "text" }
         }
       }
-    },
-  "power_type": {
-    "viridian:freeze": {
-      "fields": {
-        "movement": {
-          "type": "boolean",
-          "default": true
-        },
-        "head_movement": {
-          "type": "boolean",
-          "default": true
-        },
-        "invulnerable": {
-          "type": "boolean",
-          "default": false
-        },
-        "condition": {
-          "type": "entity_condition"
-        }
-      },
-      "source": "power/type/PlayerFreezePowerType.java:18"
-    },
-    "viridian:flap": {
-      "fields": {
-        "cooldown": {
-          "type": "double",
-          "default": 0.2
-        },
-        "max_jumps": {
-          "type": "double",
-          "default": 0
-        },
-        "recharge_power": {
-          "type": "identifier"
-        },
-        "condition": {
-          "type": "entity_condition"
-        }
-      },
-      "source": "power/type/FlapPowerType.java:26"
     }
   }
-}
 }

@@ -10027,6 +10027,65 @@
   },
   {
    "category": "power_type",
+   "id": "viridian:flap",
+   "source": "PowerTypes",
+   "fields": [
+    {
+     "name": "cooldown",
+     "kind": "float",
+     "required": false,
+     "default": 0.2
+    },
+    {
+     "name": "max_jumps",
+     "kind": "float",
+     "required": false,
+     "default": 0
+    },
+    {
+     "name": "recharge_power",
+     "kind": "identifier",
+     "required": false
+    },
+    {
+     "name": "condition",
+     "kind": "entity_condition",
+     "required": false
+    }
+   ]
+  },
+  {
+   "category": "power_type",
+   "id": "viridian:freeze",
+   "source": "PowerTypes",
+   "fields": [
+    {
+     "name": "movement",
+     "kind": "boolean",
+     "required": false,
+     "default": true
+    },
+    {
+     "name": "head_movement",
+     "kind": "boolean",
+     "required": false,
+     "default": true
+    },
+    {
+     "name": "invulnerable",
+     "kind": "boolean",
+     "required": false,
+     "default": false
+    },
+    {
+     "name": "condition",
+     "kind": "entity_condition",
+     "required": false
+    }
+   ]
+  },
+  {
+   "category": "power_type",
    "id": "viridian:hallucinate",
    "source": "PowerTypes",
    "fields": [
@@ -11354,6 +11413,11 @@
     "frequency": 4,
     "hidden": true
    },
+   "origins:flap": {
+    "type": "viridian:flap",
+    "cooldown": 0.2,
+    "max_jumps": 0
+   },
    "origins:fragile": {
     "type": "origins:attribute",
     "modifier": {
@@ -12181,6 +12245,16 @@
     },
     "order": 4,
     "impact": 1
+   },
+   "origins:testing": {
+    "powers": [
+     "origins:flap"
+    ],
+    "icon": {
+     "item": "minecraft:command_block"
+    },
+    "order": 100,
+    "impact": 0
    }
   },
   "layers": {
@@ -12198,11 +12272,13 @@
      "origins:human",
      "origins:merling",
      "origins:phantom",
-     "origins:shulk"
+     "origins:shulk",
+     "origins:testing"
     ],
     "allow_random": true,
     "exclude_random": [
-     "origins:human"
+     "origins:human",
+     "origins:testing"
     ],
     "allow_random_unchoosable": false,
     "hidden": false
@@ -12287,6 +12363,10 @@
    "power.origins.scare_creepers.description": "Creepers are scared of you and will only explode if you attack them first.",
    "power.origins.launch_into_air.name": "Gift of the Winds",
    "power.origins.launch_into_air.description": "Every 30 seconds, you are able to launch about 20 blocks up into the air.",
+   "power.origins.flap.name": "Flap",
+   "power.origins.flap.description": "Press jump while in the air to jump again.",
+   "origin.origins.testing.name": "Testing",
+   "origin.origins.testing.description": "A testing origin with only the Flap power.",
    "power.origins.elytra.name": "Winged",
    "power.origins.elytra.description": "You have Elytra wings without needing to equip any.",
    "power.origins.light_armor.name": "Need for Mobility",

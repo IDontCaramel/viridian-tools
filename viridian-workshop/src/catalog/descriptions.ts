@@ -11,6 +11,9 @@ export interface TypeInfo {
 type Entry = [group: string, label: string, description: string]
 
 const POWER_TYPES: Record<string, Entry> = {
+  flap: ['Movement', 'Flap', 'Jump again in midair, with an optional jump limit and recharge power. Viridian only.'],
+  'viridian:freeze': ['Movement', 'Freeze player', 'Stop a player from moving or looking around, with optional invulnerability. Viridian only.'],
+  modify_elytra_flight: ['Movement', 'Modify Elytra flight', 'Change Elytra drag, horizontal acceleration and maximum glide velocity. Does not grant flight. Viridian only.'],
   // triggers
   action_on_key_press: [
     'Triggers',
@@ -518,7 +521,7 @@ export function describe(category: Category, id: string): TypeInfo {
         label: 'On choosing this origin',
         description: 'Like "On gain, loss or respawn", plus an action that runs when the player picks this origin.',
       }
-    const e = POWER_TYPES[path]
+    const e = POWER_TYPES[id] ?? POWER_TYPES[path]
     if (e) return { group: e[0], label: e[1], description: e[2] }
     return { group: 'Other', label: humanize(path), description: '' }
   }

@@ -35,6 +35,7 @@ nav:
           - Freeze: types/power_types/freeze.md
           - Hallucinate: types/power_types/hallucinate.md
           - Hide model part: types/power_types/hide_model_part.md
+          - Modify Elytra flight: types/power_types/modify_elytra_flight.md
           - Neutral mob: types/power_types/neutral_mob.md
           - Passive mob: types/power_types/passive_mob.md
           - Phantom sound: types/power_types/phantom_sound.md

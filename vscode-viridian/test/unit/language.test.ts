@@ -155,7 +155,7 @@ test("all built-in mod datapack files validate cleanly", { skip: !existsSync(res
   for (const path of files) {
     const result = analyzeText(readFileSync(join(resources, path), "utf8"), `/pack/data/origins/${path}`, catalog);
     if (!result) continue;
-    assert.deepEqual(result.problems, [], path); count++;
+    assert.deepEqual(result.problems.filter(problem => problem.code !== "mod-only"), [], path); count++;
   }
   assert.ok(count >= 70, `checked ${count} files`);
 });
@@ -199,4 +199,15 @@ test("dimension definitions select fields by type", () => {
   assert.deepEqual(codes({type: "structure", dimension: "demo:room", template: "demo:room", spawn: [1, 2, 1], tile_width: 16, tile_depth: 16}, path), []);
   assert.deepEqual(codes({type: "vanilla", dimension: "minecraft:the_end", spawn: [0, 80, 0]}, path), []);
   assert.ok(codes({type: "wrong", dimension: "demo:no"}, path).includes("invalid-value"));
+});
+
+test("Elytra flight modifiers match the mod's nonnegative fields", () => {
+  assert.deepEqual(codes({ type: "viridian:modify_elytra_flight" }), ["mod-only"]);
+  assert.deepEqual(codes({ type: "viridian:modify_elytra_flight", drag: 0, speed: 2, max_velocity: 1.5,
+    condition: { type: "apoli:sneaking" } }), ["mod-only"]);
+  for (const field of ["drag", "speed", "max_velocity"]) {
+    assert.ok(codes({ type: "viridian:modify_elytra_flight", [field]: -1 }).includes("invalid-value"), field);
+    assert.ok(codes({ type: "viridian:modify_elytra_flight", [field]: {} }).includes("wrong-type"), field);
+  }
+  assert.deepEqual(codes({ type: "viridian:modify_elytra_flight", drag: 0, speed: 0, max_velocity: 0 }), ["mod-only"]);
 });
