@@ -90,7 +90,7 @@ export interface CatalogOverrides {
   registries: Partial<Record<RegistryKind, Record<string, TypeEntryOverride>>>;
 }
 
-export const DOCUMENT_KINDS = ["power", "origin", "origin_layer", "badge", "global_power_set"] as const;
+export const DOCUMENT_KINDS = ["power", "origin", "origin_layer", "badge", "global_power_set", "dimension_info"] as const;
 
 export type DocumentKind = (typeof DOCUMENT_KINDS)[number];
 

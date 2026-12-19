@@ -12,7 +12,7 @@ import { ZIP_SCHEME, ZipFileSystem } from "./features/zip.ts";
 import { registerUpdateChecker } from "./features/updates.ts";
 import { registerOriginPreview } from "./features/preview.ts";
 
-const FILES = "**/data/*/{powers,origins,origin_layers,badges,global_powers}/**/*.{json,jsonc,json5}";
+const FILES = "**/data/*/{powers,origins,origin_layers,badges,global_powers,dimension_info}/**/*.{json,jsonc,json5}";
 const decoder = new TextDecoder();
 export function activate(context: vscode.ExtensionContext): void {
   const index = new DatapackIndex(loadCatalog());

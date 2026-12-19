@@ -277,5 +277,9 @@
     "kind": "list",
     "of": "any",
     "description": "Fabric resource conditions. The file is skipped when they don't pass."
+  },
+  "dimension": {
+    "kind": "identifier",
+    "registry": "dimension"
   }
 }

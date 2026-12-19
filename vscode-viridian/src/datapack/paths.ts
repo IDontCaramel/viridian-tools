@@ -11,6 +11,7 @@ export interface DatapackFile {
 }
 
 export const FOLDERS: Record<string, DocumentKind> = {
+  dimension_info: "dimension_info",
   powers: "power",
   origins: "origin",
   origin_layers: "origin_layer",

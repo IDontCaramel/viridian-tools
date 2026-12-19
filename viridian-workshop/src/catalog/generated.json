@@ -203,6 +203,35 @@
   },
   {
    "category": "bientity_action",
+   "id": "apoli:dimension_shift",
+   "source": "BiEntityActions",
+   "fields": [
+    {
+     "name": "target_dimension",
+     "kind": "registry",
+     "registry": "dimension",
+     "required": true
+    },
+    {
+     "name": "clamp_target_to_structure",
+     "kind": "boolean",
+     "required": false,
+     "default": true
+    },
+    {
+     "name": "actor_decay",
+     "kind": "int",
+     "required": false
+    },
+    {
+     "name": "target_decay",
+     "kind": "int",
+     "required": false
+    }
+   ]
+  },
+  {
+   "category": "bientity_action",
    "id": "apoli:if_else",
    "source": "MetaActions",
    "fields": [
@@ -2211,6 +2240,24 @@
   },
   {
    "category": "entity_action",
+   "id": "apoli:dimension_shift",
+   "source": "EntityActions",
+   "fields": [
+    {
+     "name": "target_dimension",
+     "kind": "registry",
+     "registry": "dimension",
+     "required": true
+    },
+    {
+     "name": "decay",
+     "kind": "int",
+     "required": false
+    }
+   ]
+  },
+  {
+   "category": "entity_action",
    "id": "apoli:dismount",
    "source": "EntityActions",
    "fields": []
@@ -3081,6 +3128,19 @@
      "name": "item_condition",
      "kind": "item_condition",
      "required": false
+    }
+   ]
+  },
+  {
+   "category": "entity_action",
+   "id": "apoli:return_shift",
+   "source": "EntityActions",
+   "fields": [
+    {
+     "name": "to_prev_coords",
+     "kind": "boolean",
+     "required": false,
+     "default": true
     }
    ]
   },
@@ -10064,6 +10124,37 @@
      "kind": "boolean",
      "required": false,
      "default": true
+    },
+    {
+     "name": "condition",
+     "kind": "entity_condition",
+     "required": false
+    }
+   ]
+  },
+  {
+   "category": "power_type",
+   "id": "viridian:modify_elytra_flight",
+   "source": "PowerTypes",
+   "fields": [
+    {
+     "name": "drag",
+     "kind": "float",
+     "required": false,
+     "default": 1
+    },
+    {
+     "name": "speed",
+     "kind": "float",
+     "required": false,
+     "default": 1
+    },
+    {
+     "name": "max_velocity",
+     "kind": "float",
+     "required": false,
+     "default": "positive_infinity",
+     "javaDefault": "Double.POSITIVE_INFINITY"
     },
     {
      "name": "condition",

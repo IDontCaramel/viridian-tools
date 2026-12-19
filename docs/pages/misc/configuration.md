@@ -106,3 +106,7 @@ Client settings. Each player sets these in their own game, and the server's copy
 Default: `false`
 
 Set to `true` to show the hole that [`viridian:entity_wallhacks`](../types/power_types/entity_wallhacks.md) cuts into walls with `"pretty_outline": true`. With `false`, those powers still show entities through walls, just without the hole. It can make terrain rendering slower, which is why it's off by default. Restart the game after changing it.
+
+## Dimension preloading
+
+In `power_config.json5`, `dimensionPreload` contains `preloadCopyDimensions`, `preloadIndividualStructureDimensions`, `preloadVanillaDimensions` and `preloadSharedStructureDimensions`, all `true` by default. Set one to `false` to disable that category. `maxLoadRadius` defaults to `-1`, meaning no additional configured limit. The hard limit is still 32 chunks. Preloading generates terrain without ticking it.

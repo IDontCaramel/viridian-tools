@@ -72,8 +72,38 @@
         "loading_priority": { "type": "int", "default": 0 },
         "fabric:load_conditions": { "type": "resource_conditions" }
       }
-    }
-  },
+    },
+  "dimension_info": {
+    "description": "Viridian-only dimension metadata in data/<namespace>/dimension_info/.",
+    "fields": {
+      "type": {
+        "type": {
+          "kind": "enum",
+          "values": [
+            "copy",
+            "structure",
+            "vanilla"
+          ]
+        },
+        "required": true
+      },
+      "dimension": {
+        "type": "identifier",
+        "required": true
+      },
+      "load_radius": {
+        "type": "int",
+        "default": -1,
+        "description": "Chunk radius to preload. Negative disables preloading. Capped at 32."
+      },
+      "dimension_type": {
+        "type": "identifier",
+        "description": "Copy or structure only. Overrides the dimension type."
+      }
+    },
+    "source": "dimension/DimensionInfoParser.java"
+  }
+},
   "dataTypes": {
     "origin_upgrade": {
       "kind": "object",
@@ -130,8 +160,89 @@
         "id": { "type": "identifier", "required": true },
         "type": { "type": "identifier", "required": true, "description": "The recipe type, like `minecraft:crafting_shaped`." }
       }
+    },
+  "dimension_info_copy": {
+    "kind": "object",
+    "fields": {
+      "original": {
+        "type": "identifier",
+        "required": true
+      }
     }
   },
+  "dimension_info_vanilla": {
+    "kind": "object",
+    "fields": {
+      "spawn": {
+        "type": {
+          "kind": "list",
+          "of": "double",
+          "strict": true
+        },
+        "required": true
+      }
+    }
+  },
+  "dimension_info_structure": {
+    "kind": "object",
+    "fields": {
+      "template": {
+        "type": "identifier",
+        "required": true
+      },
+      "spawn": {
+        "type": {
+          "kind": "list",
+          "of": "double",
+          "strict": true
+        },
+        "required": true
+      },
+      "tile_width": {
+        "type": {
+          "kind": "int",
+          "min": 1
+        },
+        "required": true
+      },
+      "tile_depth": {
+        "type": {
+          "kind": "int",
+          "min": 1
+        },
+        "required": true
+      },
+      "individual": {
+        "type": "boolean",
+        "default": false
+      },
+      "allow_structure_modification": {
+        "type": "boolean",
+        "default": false
+      },
+      "origin_x": {
+        "type": "int",
+        "default": 0
+      },
+      "origin_y": {
+        "type": "int",
+        "default": 0
+      },
+      "origin_z": {
+        "type": "int",
+        "default": 0
+      },
+      "min_y": {
+        "type": "int",
+        "default": -64
+      },
+      "gen_depth": {
+        "type": "int",
+        "default": 384
+      }
+    }
+  }
+},
   "registries": {
     "badge_type": {
       "origins:sprite": {
@@ -163,6 +274,47 @@
           "suffix": { "type": "text" }
         }
       }
+    },
+  "power_type": {
+    "viridian:freeze": {
+      "fields": {
+        "movement": {
+          "type": "boolean",
+          "default": true
+        },
+        "head_movement": {
+          "type": "boolean",
+          "default": true
+        },
+        "invulnerable": {
+          "type": "boolean",
+          "default": false
+        },
+        "condition": {
+          "type": "entity_condition"
+        }
+      },
+      "source": "power/type/PlayerFreezePowerType.java:18"
+    },
+    "viridian:flap": {
+      "fields": {
+        "cooldown": {
+          "type": "double",
+          "default": 0.2
+        },
+        "max_jumps": {
+          "type": "double",
+          "default": 0
+        },
+        "recharge_power": {
+          "type": "identifier"
+        },
+        "condition": {
+          "type": "entity_condition"
+        }
+      },
+      "source": "power/type/FlapPowerType.java:26"
     }
   }
+}
 }

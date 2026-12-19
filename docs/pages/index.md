@@ -30,3 +30,5 @@ New features are opt-in. A world, datapack or config that doesn't use them behav
 The [Viridian VS Code extension](https://github.com/IDontCaramel/viridian-tools/releases) checks datapack files as you write them. It knows every `origins:`, `apoli:` and `viridian:` type, gives completions and hover docs, and marks Viridian-only types.
 
 The [Viridian Workshop](https://idontcaramel.github.io/viridian-tools/workshop/) lets you create and edit datapacks in your browser, then download them as a zip. Files and drafts stay in your browser.
+
+[Custom dimensions](misc/dimensions.md) covers copied worlds, tiled structures and travel in Viridian 1.4.0.

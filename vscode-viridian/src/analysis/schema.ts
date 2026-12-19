@@ -130,6 +130,11 @@ export class Schema {
 
   private documentShape(node: Node, document: DocumentKind, subPower: boolean): ObjectShape {
     const common = this.catalog.document(document).fields;
+    if (document === "dimension_info") {
+      const variant = propertyValue(node, "type")?.value;
+      const extra = this.catalog.dataType(`dimension_info_${variant}`);
+      return { fields: { ...common, ...(extra.kind === "object" ? extra.fields : {}) }, open: false, subPowers: false, hidden: new Set() };
+    }
     if (document === "power") {
       const shape = this.typedShape(node, "power_type", common, true);
       shape.subPowers = !subPower && shape.typed?.resolved?.resolved === "apoli:multiple";

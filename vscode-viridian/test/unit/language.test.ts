@@ -189,3 +189,14 @@ test("gson scalar arrays, integer strings and weighted actions follow the mod re
   assert.ok(codes(action([{ weight: {} }])).includes("wrong-type"));
   assert.ok(codes(action([{ weight: 1 }])).includes("missing-field"));
 });
+
+
+test("dimension definitions select fields by type", () => {
+  const path = "/pack/data/demo/dimension_info/copy.json5";
+  assert.equal(classifyPath(path)?.kind, "dimension_info");
+  assert.deepEqual(codes({type: "copy", dimension: "demo:copy", original: "minecraft:overworld"}, path), []);
+  assert.ok(codes({type: "copy", dimension: "demo:copy"}, path).includes("missing-field"));
+  assert.deepEqual(codes({type: "structure", dimension: "demo:room", template: "demo:room", spawn: [1, 2, 1], tile_width: 16, tile_depth: 16}, path), []);
+  assert.deepEqual(codes({type: "vanilla", dimension: "minecraft:the_end", spawn: [0, 80, 0]}, path), []);
+  assert.ok(codes({type: "wrong", dimension: "demo:no"}, path).includes("invalid-value"));
+});

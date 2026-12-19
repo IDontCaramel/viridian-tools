@@ -84,6 +84,7 @@ class Analyzer {
 
   private describeDocument(): string {
     const labels: Record<DocumentKind, string> = {
+      dimension_info: "A Viridian dimension definition",
       power: "A power",
       origin: "An origin",
       origin_layer: "An origin layer",

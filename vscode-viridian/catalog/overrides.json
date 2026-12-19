@@ -117,13 +117,22 @@
       "apoli:remove_power": { "fields": { "power": { "type": "power_id" } } },
       "apoli:drop_inventory": { "fields": { "power": { "type": "power_id" } } },
       "apoli:modify_inventory": { "fields": { "power": { "type": "power_id" } } },
-      "apoli:replace_inventory": { "fields": { "power": { "type": "power_id" } } }
-    },
+      "apoli:replace_inventory": { "fields": { "power": { "type": "power_id" } } },
+  "apoli:dimension_shift": {
+    "description": "Viridian-only dimension travel action. Requires Viridian Origins 1.4.0."
+  },
+  "apoli:return_shift": {
+    "description": "Viridian-only dimension travel action. Requires Viridian Origins 1.4.0."
+  }
+},
     "bientity_action": {
       "apoli:remove_from_set": {
         "fields": { "time_limit": null }
-      }
-    },
+      },
+  "apoli:dimension_shift": {
+    "description": "Viridian-only dimension travel action. Requires Viridian Origins 1.4.0."
+  }
+},
     "entity_condition": {
       "apoli:distance_from_coordinates": {
         "fields": { "reference": { "default": "world_origin", "defaultText": null } }

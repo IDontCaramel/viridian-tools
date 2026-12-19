@@ -19,3 +19,7 @@ Let a `moderator` group use `/origin stats` and `/origin set` with LuckPerms:
 ```
 /lp group moderator permission set viridian.command.origin true
 ```
+
+## Structure bypasses
+
+`viridian.bypass.structure_modification` allows editing protected structure blocks. `viridian.bypass.structure_bounds` allows leaving an assigned tile. Both fall back to permission level 1.
