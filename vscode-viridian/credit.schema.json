@@ -1,0 +1,20 @@
+{
+  "title": "Viridian datapack credits",
+  "description": "Place beside pack.mcmeta to credit contributors on every origin in the pack.",
+  "oneOf": [
+    { "$ref": "#/definitions/credit" },
+    { "type": "array", "items": { "$ref": "#/definitions/credit" } }
+  ],
+  "definitions": {
+    "text": { "type": ["string", "object", "array"] },
+    "credit": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "description": "Contributor's display name.", "allOf": [{ "$ref": "#/definitions/text" }] },
+        "title": { "description": "Contributor's role.", "allOf": [{ "$ref": "#/definitions/text" }] },
+        "work": { "description": "What this person contributed.", "allOf": [{ "$ref": "#/definitions/text" }] }
+      }
+    }
+  }
+}

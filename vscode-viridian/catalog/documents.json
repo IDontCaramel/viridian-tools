@@ -4,6 +4,7 @@
       "description": "An origin, offered on the selection screen of the layers that list it.",
       "source": "origin/Origin.java",
       "fields": {
+        "credits": { "type": "list<credit>", "modOnly": true, "description": "Replaces the pack's credit.json for this origin. Use [] to hide inherited credits." },
         "powers": { "type": "list<power_id>", "default": [], "description": "The powers this origin grants." },
         "icon": { "type": "item_or_item_stack", "default": "minecraft:air", "description": "The item shown for this origin." },
         "unchoosable": { "type": "boolean", "default": false, "description": "Hide it from the selection screen. It can still be given with commands, upgrades or `default_origin`." },

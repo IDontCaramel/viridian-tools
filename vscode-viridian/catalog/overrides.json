@@ -107,15 +107,33 @@
           }
         }
       },
+      "apoli:action_on_key_press": {
+        "fields": {
+          "start_ready": { "modOnly": true, "description": "Make the power usable immediately when granted. Later uses still trigger the cooldown." }
+        }
+      },
       "viridian:freeze": {
+        "fields": {
+          "attacks": { "description": "Prevent the player from attacking while the power is active." }
+        },
         "description": "Viridian-only. Stops player movement or looking around, with optional invulnerability. Available in Viridian 1.5.0."
       },
       "viridian:flap": {
-        "description": "Viridian-only. Jump again in midair, with an optional jump limit and recharge power. Available in Viridian 1.5.0.",
+        "description": "Viridian-only. Press jump to climb in midair or hold it to maintain altitude.",
         "fields": {
           "cooldown": {
             "type": { "kind": "double", "min": 0 },
             "description": "Seconds between flaps, not ticks. Rounded up to whole ticks."
+          },
+          "max_elevation_gain": {
+            "type": { "kind": "double", "min": 0 },
+            "defaultText": "unlimited",
+            "description": "Maximum height above the last flap at which a fresh press can trigger another flap, in blocks."
+          },
+          "max_velocity": {
+            "type": { "kind": "double", "min": 0 },
+            "defaultText": "unlimited",
+            "description": "Maximum horizontal speed in blocks per tick when flapping."
           },
           "max_jumps": {
             "type": { "kind": "int", "min": 0 },
@@ -162,10 +180,10 @@
 },
     "entity_condition": {
       "apoli:distance_from_coordinates": {
-        "fields": { "reference": { "default": "world_origin", "defaultText": null } }
+        "fields": { "reference": { "default": "world_origin", "defaultText": null, "type": { "kind": "enum", "values": ["world_origin", "world_spawn", "player_spawn", "player_natural_spawn"] }, "description": "player_spawn includes forced respawns. player_natural_spawn ignores them. Both fall back to world spawn." } }
       },
       "apoli:distance_from_spawn": {
-        "fields": { "reference": { "default": "world_spawn", "defaultText": null } }
+        "fields": { "reference": { "default": "world_spawn", "defaultText": null, "type": { "kind": "enum", "values": ["world_origin", "world_spawn", "player_spawn", "player_natural_spawn"] }, "description": "player_spawn includes forced respawns. player_natural_spawn ignores them. Both fall back to world spawn." } }
       },
       "apoli:power": { "fields": { "power": { "type": "power_id" } } },
       "apoli:power_active": { "fields": { "power": { "type": "power_id" } } },
@@ -180,10 +198,10 @@
     },
     "block_condition": {
       "apoli:distance_from_coordinates": {
-        "fields": { "reference": { "default": "world_origin", "defaultText": null } }
+        "fields": { "reference": { "default": "world_origin", "defaultText": null, "description": "Block conditions use world spawn for either player reference." } }
       },
       "apoli:distance_from_spawn": {
-        "fields": { "reference": { "default": "world_spawn", "defaultText": null } }
+        "fields": { "reference": { "default": "world_spawn", "defaultText": null, "description": "Block conditions use world spawn for either player reference." } }
       }
     },
     "item_condition": {

@@ -15,7 +15,13 @@ Field | Type | Default | Description
 `cooldown` | [Float][float] | `0.2` | Time between flaps, in **seconds**, not ticks. It's rounded up to whole ticks, so `0.2` is 4 ticks. Must be 0 or more.
 `max_jumps` | [Integer][int] | `0` | How many flaps the holder gets. `0` means no limit. Without `recharge_power`, the count resets when the holder lands. Must be a whole number of 0 or more.
 `recharge_power` | [Identifier][id] | _optional_ | The ID of a cooldown power, like [`apoli:cooldown`](https://origins.readthedocs.io/en/latest/types/power_types/cooldown/). If set, the holder can only flap while that power is ready, and its cooldown starts once all `max_jumps` flaps are used. Ignored when `max_jumps` is `0`.
+`max_elevation_gain` | [Float][float] | unlimited | How many blocks above the last flap the holder can start another flap with a fresh press. Must be finite and at least 0.
+`max_velocity` | [Float][float] | unlimited | Caps horizontal speed in blocks per tick while flapping. Must be finite and at least 0.
 `condition` | [Entity Condition Type][econd] | _optional_ | If set, the holder can only flap while they meet this condition.
+
+### Holding jump
+
+Hold jump through a ground jump to flap automatically once the ascent ends. The next automatic flap waits until the holder falls back to the height of the last flap. Cooldown and jump limits still apply. Release and press again to climb. `max_elevation_gain` limits where that next flap can start, so the upward impulse can still carry the holder above the threshold.
 
 ### Examples
 
@@ -67,7 +73,7 @@ The holder gets three flaps, at most one every half second. After the third, `ex
 * The jump key is fixed. Flap powers don't take a `key` field.
 * Flapping does nothing on the ground, so a normal jump still works as usual.
 * Jump Boost doesn't make flaps higher.
-* Players with an active flap power keep their sprint-jump horizontal speed while sprinting in the air. Landing or hitting a wall ends this effect.
+* After their first flap, players with an active flap power keep their sprint-jump horizontal speed while sprinting in the air. Landing or hitting a wall ends this effect.
 * With `recharge_power`, landing doesn't reset the count. The count only resets when the recharge power's cooldown starts.
 * If `recharge_power` names a power the holder doesn't have, or one that isn't a cooldown power, the holder can't flap at all. The power still loads.
 * The number of flaps used is saved, so leaving and rejoining in midair doesn't give them back.

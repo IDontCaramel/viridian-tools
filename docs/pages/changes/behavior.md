@@ -20,7 +20,7 @@ Players cannot move until they have chosen an origin for every required layer. C
 
 ## Origin chooser overview
 
-Since Viridian 1.5.0, choosing an origin starts with a card list when the layer has more than one option. Click a card to read that origin's powers, then select it. A layer with only one option opens that origin directly.
+Since Viridian 1.5.0, choosing an origin starts with a card list when the layer has more than one option. Click a card to read that origin's powers, then select it. A layer with only one option opens that origin directly. Cards in the same row line up even when descriptions differ in length.
 
 ## Camera at small scales
 

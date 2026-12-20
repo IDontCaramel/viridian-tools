@@ -2,7 +2,7 @@
   "name": "vscode-viridian",
   "displayName": "Viridian Origins Datapacks",
   "description": "Validation, autocomplete, hover docs and navigation for Origins/Apoli datapacks on Viridian Origins",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "publisher": "caramel",
   "license": "MIT",
   "private": true,
@@ -30,6 +30,9 @@
     "onLanguage:json5"
   ],
   "contributes": {
+    "jsonValidation": [
+      { "fileMatch": "**/credit.json", "url": "./credit.schema.json" }
+    ],
     "commands": [
       {
         "command": "viridian.newDatapack",

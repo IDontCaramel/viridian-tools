@@ -1,6 +1,6 @@
 # Adjusted powers
 
-These built-in Origins powers behave differently in Viridian than in Origins 1.20. Everything else in the built-in origins matches the original.
+These built-in Origins powers behave differently in Viridian than in Origins 1.20.
 
 ## Phasing blindness (Phantom)
 

@@ -251,7 +251,7 @@
             "type": "int"
           }
         },
-        "source": "power/condition/DistanceFromCoordinatesCondition.java:42"
+        "source": "power/condition/DistanceFromCoordinatesCondition.java:43"
       },
       "apoli:distance_from_spawn": {
         "fields": {
@@ -314,7 +314,7 @@
             "type": "int"
           }
         },
-        "source": "power/condition/DistanceFromCoordinatesCondition.java:42"
+        "source": "power/condition/DistanceFromCoordinatesCondition.java:43"
       },
       "apoli:elytra_flight_possible": {
         "fields": {
@@ -1508,7 +1508,7 @@
             "type": "int"
           }
         },
-        "source": "power/condition/DistanceFromCoordinatesCondition.java:42"
+        "source": "power/condition/DistanceFromCoordinatesCondition.java:43"
       },
       "apoli:distance_from_spawn": {
         "fields": {
@@ -1571,7 +1571,7 @@
             "type": "int"
           }
         },
-        "source": "power/condition/DistanceFromCoordinatesCondition.java:42"
+        "source": "power/condition/DistanceFromCoordinatesCondition.java:43"
       },
       "apoli:exposed_to_sky": {
         "fields": {},
@@ -4161,6 +4161,10 @@
           },
           "condition": {
             "type": "entity_condition"
+          },
+          "start_ready": {
+            "type": "boolean",
+            "default": false
           }
         },
         "source": "power/type/ActiveSelfPowerType.java:24"
@@ -4958,7 +4962,7 @@
             "type": "entity_condition"
           }
         },
-        "source": "power/type/ActiveSelfPowerType.java:35"
+        "source": "power/type/ActiveSelfPowerType.java:36"
       },
       "apoli:lava_vision": {
         "fields": {
@@ -6580,6 +6584,14 @@
           "recharge_power": {
             "type": "identifier"
           },
+          "max_elevation_gain": {
+            "type": "double",
+            "defaultText": "Double.MAX_VALUE"
+          },
+          "max_velocity": {
+            "type": "double",
+            "defaultText": "Double.MAX_VALUE"
+          },
           "condition": {
             "type": "entity_condition"
           }
@@ -6597,6 +6609,10 @@
             "default": true
           },
           "invulnerable": {
+            "type": "boolean",
+            "default": false
+          },
+          "attacks": {
             "type": "boolean",
             "default": false
           },
@@ -7204,6 +7220,9 @@
   "builtin": {
     "powers": [
       "origins:aerial_combatant",
+      "origins:afk",
+      "origins:afk_activate",
+      "origins:afk_freeze",
       "origins:air_from_potions",
       "origins:aqua_affinity",
       "origins:aqua_affinity_underwater",
@@ -7275,6 +7294,7 @@
       "origins:translucent",
       "origins:vegetarian",
       "origins:velvet_paws",
+      "origins:wasd",
       "origins:water_breathing",
       "origins:water_vision",
       "origins:water_vulnerability",
@@ -7291,8 +7311,7 @@
       "origins:human",
       "origins:merling",
       "origins:phantom",
-      "origins:shulk",
-      "origins:testing"
+      "origins:shulk"
     ],
     "layers": [
       "origins:origin"

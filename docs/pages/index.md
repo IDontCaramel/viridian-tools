@@ -8,6 +8,7 @@ These docs cover **only what Viridian adds or changes**. For everything else, li
 
 ## What's here
 
+* **[Datapack additions in Viridian 1.6.2](changes/datapacks.md)** cover credits, synced assets, player spawn conditions and key press powers.
 * **[Power types](types/power_types/index.md)**: new power types under the `viridian:` namespace, such as mob behavior, movement, player model changes, transformation and paranoia effects.
 * **[Action types](types/entity_action_types/index.md)**: new entity and bi-entity actions.
 * **[Adjusted powers](changes/adjusted_powers.md)**: built-in origin powers that behave differently from Origins 1.20, and why.

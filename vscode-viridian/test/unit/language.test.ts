@@ -227,3 +227,23 @@ test("Elytra flight modifiers match the mod's nonnegative fields", () => {
   }
   assert.deepEqual(codes({ type: "viridian:modify_elytra_flight", drag: 0, speed: 0, max_velocity: 0 }), ["mod-only"]);
 });
+
+test("Viridian 1.6.2 origin credits, power options and spawn references", () => {
+  const credit = { name: { text: "Ada" }, title: "Artist", work: "Icons" };
+  for (const credits of [credit, [credit], []]) {
+    assert.deepEqual(codes({ credits }, originPath), ["mod-only"]);
+  }
+  assert.ok(codes({ credits: [{ title: "Artist" }] }, originPath).includes("missing-field"));
+  assert.deepEqual(codes({ type: "viridian:freeze", attacks: true }), ["mod-only"]);
+  assert.deepEqual(codes({ type: "origins:active_self", start_ready: true, entity_action: { type: "origins:nothing" } }), ["mod-only"]);
+  for (const field of ["max_velocity", "max_elevation_gain"]) {
+    assert.deepEqual(codes({ type: "viridian:flap", [field]: 0 }), ["mod-only"]);
+    assert.ok(codes({ type: "viridian:flap", [field]: -1 }).includes("invalid-value"));
+  }
+  for (const type of ["apoli:distance_from_coordinates", "apoli:distance_from_spawn"]) {
+    for (const reference of ["player_spawn", "player_natural_spawn"]) {
+      const condition = { type, reference, comparison: "<", compare_to: 10 };
+      assert.deepEqual(codes({ type: "viridian:freeze", condition }), ["mod-only"]);
+    }
+  }
+});

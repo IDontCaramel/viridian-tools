@@ -8,6 +8,14 @@
   "positive_int": { "kind": "int", "min": 1, "description": "A whole number of at least 1." },
   "positive_float": { "kind": "float", "min": 0.0000001, "description": "A number above 0." },
   "positive_double": { "kind": "double", "min": 0.0000001, "description": "A number above 0." },
+  "credit": {
+    "kind": "object",
+    "fields": {
+      "name": { "type": "text", "required": true, "description": "Contributor's display name." },
+      "title": { "type": "text", "description": "Contributor's role." },
+      "work": { "type": "text", "description": "What this person contributed." }
+    }
+  },
   "text": {
     "kind": "text",
     "description": "A text component: a plain string, a JSON text object, or an array of them."

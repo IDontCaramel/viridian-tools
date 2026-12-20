@@ -6,6 +6,8 @@ Open a folder containing a datapack with `pack.mcmeta`. Packs can be nested insi
 
 JSON, JSONC and JSON5 files are supported where the mod accepts them. Global power sets use `.json`. The extension reads existing documents without formatting or rewriting them. Unknown fields remain untouched. Unsupported types produce warnings, while rejected values and missing required fields produce errors. `viridian:` types are labeled as Viridian-only.
 
+Viridian 1.6.2 support includes origin `credits`, completion and validation for `credit.json` beside `pack.mcmeta`, player spawn references, held-jump flap limits, attack blocking and `start_ready` on key press powers.
+
 ## Installation
 
 Download the latest `.vsix` file from [GitHub Releases](https://github.com/IDontCaramel/viridian-tools/releases). In VS Code, open the Extensions view, choose the `...` menu, and select **Install from VSIX...**.
