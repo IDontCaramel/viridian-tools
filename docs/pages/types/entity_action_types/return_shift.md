@@ -1,6 +1,6 @@
 # Return shift
 
-Returns a player from a previous shift. This action is a Viridian-only addition.
+Returns a player from a previous shift.
 
 Type ID: `viridian:return_shift`
 

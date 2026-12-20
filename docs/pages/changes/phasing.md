@@ -2,36 +2,28 @@
 
 Power type: `origins:phasing` / `apoli:phasing`
 
-Viridian adds two optional fields and a new `render_type` to the phasing power type, and changes how the third person camera works with it. A phasing power that doesn't use them looks the same as in Origins 1.20.
+## Built-in Phantom
+
+The Phantom's `origins:phasing` power uses `"render_type": "none"` to remove blindness fog. [Server settings](../misc/configuration.md#disablephantomblindness) can override this power without affecting custom phasing powers.
 
 ## Third person camera (F5)
 
-In Origins, a phasing power with `"render_type": "remove_blocks"` forces first person, and with the other render types the F5 camera gets stuck at the player's head while they're inside a wall.
-
-In Viridian the F5 camera passes through every block the player can phase through and stops at blocks they can't. This works for every `render_type`. With `blindness` the blocks stay solid, so in third person you see the outside of the wall you're in, and the fog also kicks in when the camera ends up inside a wall. It works best with a [`shape`](#new-fields).
+The camera passes through blocks the player can phase through and stops at other blocks.
 
 ## New fields
 
-These fields only do something on Viridian. The original Origins mod ignores them. With `"render_type": "remove_blocks"`, the power falls back to the original block hiding behavior there. The new `inverted` render type requires Viridian.
+Original Origins ignores `shape` and `alpha`.
 
 Field | Type | Default | Description
 ------|------|---------|-------------
 `shape` | [Shape][shape] | _optional_ | Only with `"render_type": "remove_blocks"` or `"inverted"`. Hides every block the player can phase through within `view_distance` of their eyes, in this shape. Without it, `remove_blocks` only hides the blocks at the player's eyes, like in Origins, and `inverted` uses `sphere`.
 `alpha` | [Float][float] | `0` | Only with `remove_blocks` and a `shape`. How visible the hidden blocks stay, from `0` (gone) to `1` (fully visible). Above `0` the blocks are drawn see-through, so the player can still tell what's around them. Values outside `0` to `1` are refused.
 
-How `shape` works:
-
-* It only turns on while the player's eyes are inside a block they can phase through. Walking around normally shows the world as usual.
-* `view_distance` is the radius, in blocks. It can include fractions and has no 16 block cap. Only loaded terrain near the player's render distance is affected.
-* Only blocks the power lets the player through are hidden (`block_condition` and `blacklist`). Air and liquids never are.
-* The blocks around the hidden area draw their inner sides, so being underground looks like standing in a cave instead of looking through the world.
-* The blocks only change on the player's own screen. Other players and the server see nothing different.
+The shape activates when the player's eyes enter a block they can phase through. `view_distance` sets the radius in blocks and accepts fractions. Only loaded blocks allowed by `block_condition` and `blacklist` disappear, and only for the holder. Air and liquids are unaffected.
 
 ## Inverted render type
 
-`"render_type": "inverted"` is new in Viridian. It works like `remove_blocks` with a `shape`, and uses `sphere` when `shape` is left out. The hidden blocks disappear and the places where they touch air are drawn solid, seen from behind. Caves and the open air past the wall show up as solid shapes, as if rock and air had swapped places.
-
-`alpha` does nothing with `inverted`.
+`"render_type": "inverted"` hides nearby blocks and makes caves and open air look solid. It ignores `alpha`.
 
 !!! warning
     The original Origins mod doesn't know `inverted` and won't load a power that uses it.
@@ -77,10 +69,7 @@ While inside a wall, the blocks within 10 blocks of the player's eyes turn insid
 
 ## Notes
 
-* Chests and other blocks with their own renderer aren't drawn while they're hidden.
-* Lighting isn't recalculated, so the inside of a fully enclosed hidden area is as dark as the blocks around it.
 * When a player has several shaped or inverted phasing powers, the one with the smallest `view_distance` is used.
-* The built-in Phantom can use this through the [`phantomPhasingShape`](../misc/configuration.md#phantomphasingshape) config option.
 
 [shape]: https://origins.readthedocs.io/en/latest/types/data_types/shape/
 [float]: https://origins.readthedocs.io/en/latest/types/data_types/float/

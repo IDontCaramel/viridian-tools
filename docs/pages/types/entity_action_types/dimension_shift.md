@@ -1,6 +1,6 @@
 # Dimension shift
 
-Moves a player into another dimension. This action is a Viridian-only addition.
+Moves a player into another dimension.
 
 Type ID: `viridian:dimension_shift`
 

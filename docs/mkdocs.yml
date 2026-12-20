@@ -44,20 +44,18 @@ nav:
           - Shuffle skins: types/power_types/shuffle_skins.md
           - Skin: types/power_types/skin.md
           - Transform: types/power_types/transform.md
-      - Entity action types:
+      - Actions:
           - Overview: types/entity_action_types/index.md
           - Dimension shift: types/entity_action_types/dimension_shift.md
           - Return shift: types/entity_action_types/return_shift.md
           - Anger nearby: types/entity_action_types/anger_nearby.md
           - Modify crosshair: types/entity_action_types/modify_crosshair.md
-      - Bi-entity action types:
+      - Bi-entity actions:
           - Dimension shift: types/bientity_action_types/dimension_shift.md
           - Anger nearby: types/bientity_action_types/anger_nearby.md
   - Changes from Origins:
-      - Adjusted powers: changes/adjusted_powers.md
       - Phasing: changes/phasing.md
       - Datapack additions: changes/datapacks.md
-      - Other behavior changes: changes/behavior.md
   - Misc:
       - Custom dimensions: misc/dimensions.md
       - Commands: misc/commands.md

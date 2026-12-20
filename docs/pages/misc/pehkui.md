@@ -27,4 +27,3 @@ The player shrinks to half size when they pick the origin.
 ## Notes
 
 * Scale types inside selectors need a namespace, like in Pehkui.
-* Scale data shows up under `pehkui` in NBT on purpose, so packs that read it keep working.

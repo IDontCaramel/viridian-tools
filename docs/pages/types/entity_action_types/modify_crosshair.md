@@ -1,6 +1,6 @@
 # Modify crosshair
 
-Replaces a player's crosshair with an animation. This action only works in Viridian Origins.
+Replaces a player's crosshair with an animation.
 
 Type ID: `viridian:modify_crosshair`
 

@@ -4,8 +4,7 @@
 
 Plays sounds at random spots around the holder, like a creeper hissing or a door opening, with nothing there to make them.
 
-!!! note
-    This is a [paranoia power](index.md#paranoia-client-only). Only the holder sees or hears it, and its `condition` is checked on the holder's client.
+[Client only](index.md#paranoia-client-only) · The holder’s client checks `condition`.
 
 Type ID: `viridian:phantom_sound`
 
@@ -36,10 +35,6 @@ The default `sounds` are `minecraft:entity.creeper.primed`, `minecraft:entity.zo
 ```
 
 Once a minute there's a 30% chance the holder hears a creeper hiss nearby.
-
-### Notes
-
-* Sounds play in the Hostile Creatures volume category.
 
 [float]: https://origins.readthedocs.io/en/latest/types/data_types/float/
 [int]: https://origins.readthedocs.io/en/latest/types/data_types/integer/

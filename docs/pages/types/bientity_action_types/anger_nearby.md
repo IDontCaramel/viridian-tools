@@ -37,7 +37,7 @@ When the holder hits something, wolves within 16 blocks of the holder attack it.
 ### Notes
 
 * The actor and the target are never angered themselves.
-* The anger sticks, the same as if the target had hit the mob. Neutral mobs like wolves, bees, endermen and iron golems stay angry. Piglins and hoglins stay angry for 30 seconds, like when they're hurt.
+* Anger lasts as if the mob had been hit. Piglins and hoglins stay angry for 30 seconds.
 * Mobs that can't attack the target stay calm. This includes creative and spectator players, and players with [`viridian:passive_mob`](../power_types/passive_mob.md) for that mob.
 * Does nothing on the client, or when the target isn't a living entity.
 

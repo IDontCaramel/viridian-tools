@@ -1,6 +1,6 @@
 # Dimension shift
 
-Moves a player actor and a target entity into a dimension together. This action is a Viridian-only addition.
+Moves a player actor and a target entity into a dimension together.
 
 Type ID: `viridian:dimension_shift`
 

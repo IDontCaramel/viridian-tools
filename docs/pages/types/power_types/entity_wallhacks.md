@@ -2,9 +2,7 @@
 
 [Power type](index.md)
 
-The holder sees entities through walls. This power is only available in Viridian. When blocks stand between the holder's eyes and an entity, the entity is drawn on top of the terrain anyway. Entities in plain sight look normal.
-
-Only the holder sees this. Other players and the server see nothing different.
+Only the holder sees matching entities through walls.
 
 Type ID: `viridian:entity_wallhacks`
 
@@ -45,12 +43,11 @@ The holder sees undead mobs through walls.
 }
 ```
 
-Entities within 16 blocks of the holder show up through walls, each in a wide hole cut into the terrain. Players without `prettyOutlines` on still see the entities, just without the hole.
+Entities within 16 blocks appear through wide openings in walls.
 
 ### Notes
 
-* Only blocks count as walls. Water and other fluids don't hide anything, so entities behind them look normal.
-* Entities whose hitbox center is more than 512 blocks from the holder's eyes are never drawn through walls.
+* The maximum range is 512 blocks.
 * If several pretty outline powers match the same entity, the biggest `padding` is used.
 * The hole only shows with the vanilla terrain shaders and resource packs that keep them close to vanilla. With Sodium, Iris or a shader pack, players get the plain look.
 * The `condition` and both entity filters are checked on the holder's client. Conditions that need data only the server has, like scoreboard values or advancements, can be wrong there.

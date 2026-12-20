@@ -4,7 +4,7 @@
 
 Changes the holder's skin, player model or cape. The skin can come from a PNG in the datapack or be copied from another player.
 
-The change is purely visual and shows for every player, in third person, first person hands, on the cape and on the elytra.
+Everyone sees the change.
 
 Type ID: `viridian:skin`
 
@@ -40,8 +40,6 @@ The holder uses the skin at `data/mypack/skins/frog.png` with slim arms.
 }
 ```
 
-The holder looks like Notch.
-
 ### Texture rules
 
 Datapack PNGs are checked when the datapack loads. Files that don't meet these rules are skipped with a warning in the server log:
@@ -55,8 +53,6 @@ Datapack PNGs are checked when the datapack loads. Files that don't meet these r
 
 * The `condition` is checked on each player's client, like [`apoli:model_color`](https://origins.readthedocs.io/en/latest/types/power_types/model_color/). Conditions that need server-only data can show differently to different players.
 * The tab list and player head items keep the real skin.
-* A datapack cape only shows when the holder has capes turned on in their skin settings.
-* While a `player` skin is loading, or if the lookup fails, the holder keeps their own skin.
 
 [float]: https://origins.readthedocs.io/en/latest/types/data_types/float/
 [int]: https://origins.readthedocs.io/en/latest/types/data_types/integer/

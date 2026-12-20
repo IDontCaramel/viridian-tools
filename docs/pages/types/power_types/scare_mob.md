@@ -27,8 +27,6 @@ Field | Type | Default | Description
 }
 ```
 
-Skeletons run away from the holder.
-
 ### Notes
 
 * Creative and spectator players don't scare mobs.

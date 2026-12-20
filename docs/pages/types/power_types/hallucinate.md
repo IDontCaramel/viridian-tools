@@ -4,8 +4,7 @@
 
 Every now and then a fake mob or player appears beside or behind the holder, never straight ahead. It stands still and stares at the holder, then vanishes.
 
-!!! note
-    This is a [paranoia power](index.md#paranoia-client-only). Only the holder sees or hears it, and its `condition` is checked on the holder's client.
+[Client only](index.md#paranoia-client-only) · The holder’s client checks `condition`.
 
 Type ID: `viridian:hallucinate`
 
@@ -32,7 +31,7 @@ The default `entity_types` are zombie, skeleton, creeper, spider, enderman and p
 }
 ```
 
-Every minute there's a 50% chance that a zombie, skeleton, creeper, spider, enderman or player appears somewhere behind the holder for up to 10 seconds.
+By default, a hallucination has a 50% chance to appear each minute and lasts up to 10 seconds.
 
 ```json
 {
@@ -54,7 +53,6 @@ In the dark, the holder sometimes sees another player watching them.
 
 * A `minecraft:player` hallucination is a random other player the holder has seen on this server, with their skin and name tag. If nobody else was seen yet, it's the holder themselves.
 * Each power shows at most one hallucination at a time.
-* Hallucinations freeze while the game is paused or the tick rate is frozen.
 
 [float]: https://origins.readthedocs.io/en/latest/types/data_types/float/
 [int]: https://origins.readthedocs.io/en/latest/types/data_types/integer/

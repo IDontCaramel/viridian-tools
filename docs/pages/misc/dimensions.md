@@ -1,6 +1,6 @@
 # Custom dimensions
 
-Viridian 1.4.0 adds definitions in `data/<namespace>/dimension_info/<name>.json`. JSON5 and JSONC also work. This format is Viridian-only. The `dimension` field names the destination, independently of the filename.
+Define dimensions in `data/<namespace>/dimension_info/<name>.json`. JSON5 and JSONC also work. This format is Viridian-only. The `dimension` field names the destination, independently of the filename.
 
 ## Fields
 
@@ -50,6 +50,6 @@ Templates must have positive dimensions and at most 4,194,304 blocks. Only the f
 
 Add new dimensions before starting the server. `/reload` updates spawn, preload radius and structure modification settings. Layout and generator changes require a restart.
 
-Preloading generates terrain without ticking blocks or entities. It begins when an active power targeting the dimension reaches 90% of its cooldown. Radii are capped at 32 chunks and may be reduced by the [configuration](configuration.md).
+Preloading starts at 90% of the targeting power’s cooldown and generates terrain without ticking it. The radius is capped at 32 chunks or a lower [configured limit](configuration.md#dimension-preloading).
 
-Use [dimension shift](../types/entity_action_types/dimension_shift.md) to enter and [return shift](../types/entity_action_types/return_shift.md) to leave. Clear midair destinations are accepted. A blocked destination gets a search within two blocks horizontally and three vertically; the shift fails if no clear position fits within the world border and height limits. This does not guarantee solid ground or protection from hazards.
+Use [dimension shift](../types/entity_action_types/dimension_shift.md) to enter and [return shift](../types/entity_action_types/return_shift.md) to leave. If blocked, the shift looks for space within 2 blocks horizontally and 3 vertically, inside world limits. It fails if none fits. Midair and hazardous destinations are allowed.

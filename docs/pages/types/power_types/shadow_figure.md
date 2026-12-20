@@ -4,8 +4,7 @@
 
 Random living entities are drawn as flat black silhouettes, without armor, held items, name tags or other details.
 
-!!! note
-    This is a [paranoia power](index.md#paranoia-client-only). Only the holder sees or hears it, and its `condition` is checked on the holder's client.
+[Client only](index.md#paranoia-client-only) · The holder’s client checks `condition`.
 
 Type ID: `viridian:shadow_figure`
 

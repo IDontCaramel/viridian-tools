@@ -2,9 +2,7 @@
 
 [Power Type](index.md)
 
-Matching mobs never attack the holder. They won't target the holder, won't keep them as a target, and stay calm even when the holder hits them.
-
-This covers mobs that pick targets through goals (zombies, spiders), through their brain (piglins, hoglins), wardens, the ender dragon, and contact damage from slimes and magma cubes.
+Matching mobs never attack the holder, even in retaliation. This also prevents contact damage from slimes and magma cubes.
 
 Type ID: `viridian:passive_mob`
 
@@ -27,8 +25,6 @@ Field | Type | Default | Description
 }
 ```
 
-Creepers never attack the holder.
-
 ```json
 {
     "type": "viridian:passive_mob",
@@ -48,7 +44,6 @@ Undead mobs leave the holder alone while the holder isn't in sunlight.
 ### Notes
 
 * If the holder also has [`viridian:neutral_mob`](neutral_mob.md) for the same mob, `passive_mob` wins.
-* Creative and spectator players are already ignored by mobs, so the power changes nothing for them.
 
 [float]: https://origins.readthedocs.io/en/latest/types/data_types/float/
 [int]: https://origins.readthedocs.io/en/latest/types/data_types/integer/

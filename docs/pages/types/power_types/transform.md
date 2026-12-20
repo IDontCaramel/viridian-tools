@@ -27,8 +27,6 @@ Field | Type | Default | Description
 }
 ```
 
-The holder looks like a pig as long as they have the power.
-
 ```json
 {
     "type": "viridian:transform",
@@ -47,8 +45,7 @@ The holder can press their primary ability key to turn into a baby zombie, and p
 
 * [`apoli:power_active`](https://origins.readthedocs.io/en/latest/types/entity_condition_types/power_active/) is true while the holder is transformed.
 * The toggle state is saved and kept through `/reload`.
-* Turning back, losing the power or failing its `condition` restores the player's normal hitbox and eye height.
-* Animations that come from the mob's own AI (like a chicken flapping its wings) don't play.
+
 * Entities that can't exist on their own, like players and fishing bobbers, can't be used. The holder is drawn normally and a warning is logged.
 * While transformed, [`viridian:skin`](skin.md), [`viridian:hide_model_part`](hide_model_part.md) and [`apoli:model_color`](https://origins.readthedocs.io/en/latest/types/power_types/model_color/) don't show.
 

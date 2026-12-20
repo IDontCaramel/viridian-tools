@@ -38,8 +38,6 @@ Hiding a base part also hides its outer layer. An outer layer can be hidden on i
 }
 ```
 
-The holder and their armor and held items are invisible.
-
 ```json
 {
     "type": "viridian:hide_model_part",

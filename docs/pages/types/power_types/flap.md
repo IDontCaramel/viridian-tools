@@ -6,8 +6,6 @@ Lets the holder jump again while in the air by pressing the jump key. Each flap 
 
 Type ID: `viridian:flap`
 
-Available in Viridian 1.5.0 on Minecraft 26.4. This power is Viridian-only.
-
 ### Fields
 
 Field | Type | Default | Description
@@ -21,7 +19,7 @@ Field | Type | Default | Description
 
 ### Holding jump
 
-Hold jump through a ground jump to flap automatically once the ascent ends. The next automatic flap waits until the holder falls back to the height of the last flap. Cooldown and jump limits still apply. Release and press again to climb. `max_elevation_gain` limits where that next flap can start, so the upward impulse can still carry the holder above the threshold.
+Hold jump to flap at the peak of a ground jump. Automatic flaps wait until you fall back to the previous flap height. Press again to climb. `max_elevation_gain` limits where a flap starts, so you can rise above it.
 
 ### Examples
 
@@ -30,8 +28,6 @@ Hold jump through a ground jump to flap automatically once the ascent ends. The 
     "type": "viridian:flap"
 }
 ```
-
-The holder can flap as often as they like in the air, every 0.2 seconds.
 
 ```json
 {
@@ -71,12 +67,11 @@ The holder gets three flaps, at most one every half second. After the third, `ex
 ### Notes
 
 * The jump key is fixed. Flap powers don't take a `key` field.
-* Flapping does nothing on the ground, so a normal jump still works as usual.
+
 * Jump Boost doesn't make flaps higher.
-* After their first flap, players with an active flap power keep their sprint-jump horizontal speed while sprinting in the air. Landing or hitting a wall ends this effect.
+* Flapping preserves sprint-jump speed until the player stops sprinting, lands or hits a wall.
 * With `recharge_power`, landing doesn't reset the count. The count only resets when the recharge power's cooldown starts.
 * If `recharge_power` names a power the holder doesn't have, or one that isn't a cooldown power, the holder can't flap at all. The power still loads.
-* The number of flaps used is saved, so leaving and rejoining in midair doesn't give them back.
 
 [float]: https://origins.readthedocs.io/en/latest/types/data_types/float/
 [int]: https://origins.readthedocs.io/en/latest/types/data_types/integer/

@@ -2,10 +2,9 @@
 
 [Power Type](index.md)
 
-Random items look enchanted to the holder. This shows everywhere items are drawn: in inventories, in hands, on the ground, in item frames and on worn armor.
+Random items look enchanted to the holder.
 
-!!! note
-    This is a [paranoia power](index.md#paranoia-client-only). Only the holder sees or hears it, and its `condition` is checked on the holder's client.
+[Client only](index.md#paranoia-client-only) · The holder’s client checks `condition`.
 
 Type ID: `viridian:false_glint`
 

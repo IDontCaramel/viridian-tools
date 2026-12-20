@@ -6,8 +6,6 @@ Changes drag, horizontal acceleration and maximum speed while the holder glides 
 
 Type ID: `viridian:modify_elytra_flight`
 
-This power is Viridian-only. Available since Viridian 1.3.0 on Minecraft 26.4.
-
 ### Fields
 
 Field | Type | Default | Description

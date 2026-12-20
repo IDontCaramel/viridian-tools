@@ -8,8 +8,6 @@ This is a different type from [`apoli:freeze`](https://origins.readthedocs.io/en
 
 Type ID: `viridian:freeze`
 
-Available in Viridian 1.5.0 on Minecraft 26.4. This power is Viridian-only.
-
 ### Fields
 
 Field | Type | Default | Description
@@ -51,8 +49,6 @@ While sneaking, the player can walk but can't turn their head, and takes no dama
 ### Notes
 
 * Only players are affected. Mobs with this power move normally.
-* A player frozen in midair stays there and isn't kicked for flying.
-* Each field works on its own. With all four set to `false`, the power does nothing.
 
 [bool]: https://origins.readthedocs.io/en/latest/types/data_types/boolean/
 [econd]: https://origins.readthedocs.io/en/latest/types/entity_condition_types/

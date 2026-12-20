@@ -1,8 +1,6 @@
 # Commands
 
-Viridian keeps every command from Origins with the same syntax. These are the ones it adds. For the original commands (`/origin set`, `/power`, `/resource` and the rest), see the [Origins docs](https://origins.readthedocs.io/en/latest/misc/commands/origin/).
-
-All of them can be given to players with [permissions](permissions.md).
+See [Origins commands](https://origins.readthedocs.io/en/latest/misc/commands/origin/) for standard commands and [Permissions](permissions.md) for access levels and unlimited changes.
 
 ## `/origin change`
 
@@ -11,13 +9,7 @@ All of them can be given to players with [permissions](permissions.md).
 /origin changes
 ```
 
-Lets a player pick their origins again, without an admin. This uses up one of their origin changes and reopens the selection screen for every layer.
-
-`/origin changes` shows how many changes the player has left.
-
-Players get no changes by default, so the command does nothing until a server sets an allowance with [`defaultOriginChanges`](configuration.md#defaultoriginchanges) or the commands below. Players with the `viridian.command.originchanges` [permission](permissions.md) or permission level 2 can always use it, and it doesn't count against their changes.
-
-It fails while the player still has an origin to pick, or when no layer has another origin to choose.
+`/origin change` spends one change to reopen selection for all layers. Players must finish their current selection and have at least one alternative origin. `/origin changes` shows the remaining allowance, which [defaults to zero](configuration.md#defaultoriginchanges).
 
 ### Managing changes
 
@@ -28,8 +20,6 @@ It fails while the player still has an origin to pick, or when no layer has anot
 
 * `/origin changes <amount>` sets how many changes every player gets, and saves it to `defaultOriginChanges`. `-1` means unlimited. Changes players already used still count.
 * `/origin changes add <player> <amount>` gives one online player extra changes.
-
-Needs `viridian.command.originchanges`, or permission level 2.
 
 Admin commands like `/origin set`, `/origin gui` and `/origin random` never use up a change.
 
@@ -44,8 +34,6 @@ Admin commands like `/origin set`, `/origin gui` and `/origin random` never use 
 
 `/origins stats` works too.
 
-Needs `viridian.command.origin`, or permission level 2.
-
 ## `/origin list`
 
 ```
@@ -54,10 +42,6 @@ Needs `viridian.command.origin`, or permission level 2.
 
 Lists every loaded layer with its origins, and origins that aren't in any layer.
 
-Needs `viridian.command.origin`, or permission level 2.
-
 ## `/scale`
 
 The `/scale` command from Pehkui, with all its subcommands. See [Pehkui compatibility](pehkui.md).
-
-Needs `viridian.command.scale`, or permission level 1.
